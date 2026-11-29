@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T14:08:48+00:00",
+  "updated_at": "2026-11-29T17:28:22+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 95,
-  "solar_w": 213,
-  "house_w": 1483,
-  "battery_w": -1504,
-  "grid_w": 82,
+  "soc_percent": 59,
+  "solar_w": 0,
+  "house_w": 3207,
+  "battery_w": -3421,
+  "grid_w": 14,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-11-29T14:06:32Z",
+  "sample_time_utc": "2026-11-29T17:23:55Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "cold_day_free_window_strict_cap"
   },
   "next_power_up": null,
-  "last_action": "\u26a1 14:00 peak check: SOC 95%, house ~1.3\u20131.5 kW (not sustained heating), solar ~0.2 kW; projected 16:00 ~77% \u2265 75% \u2192 no top-up\n\ud83e\uddf9 Happy Hour 12:00\u201313:00 done, cleared spent slot; overnight 02:50\u201305:00 @80% kept; no Power Down today",
-  "updated": "2026-11-29T14:08:48+00:00",
+  "last_action": "\u26a1 Happy Hour Sun 29 Nov 12:00\u201313:00 GMT done\n\u26a1 17:30 Power Up check: no new Power Up (Gmail; Laura AOL IMAP down)\n\ud83d\udd0b SOC 59%, overnight 02:50\u201305:00 @80% kept (01:30 sizes it)",
+  "updated": "2026-11-29T17:28:22+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "sun",
@@ -41,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-11-24T04:58:12+00:00",
-      "w": 5676
-    },
     {
       "t": "2026-11-24T06:03:59+00:00",
       "w": -947
@@ -280,13 +276,13 @@
     {
       "t": "2026-11-29T14:06:32+00:00",
       "w": -1504
+    },
+    {
+      "t": "2026-11-29T17:23:55+00:00",
+      "w": -3421
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-11-27T02:18:19+00:00",
-      "soc": 6
-    },
     {
       "t": "2026-11-27T03:03:53+00:00",
       "soc": 33
@@ -402,6 +398,10 @@
     {
       "t": "2026-11-29T14:06:32+00:00",
       "soc": 95
+    },
+    {
+      "t": "2026-11-29T17:23:55+00:00",
+      "soc": 59
     }
   ],
   "booked_power_up": null,
