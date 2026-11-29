@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T07:49:59+00:00",
+  "updated_at": "2026-11-29T14:08:48+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 65,
-  "solar_w": 0,
-  "house_w": 587,
-  "battery_w": -657,
-  "grid_w": 3,
+  "soc_percent": 95,
+  "solar_w": 213,
+  "house_w": 1483,
+  "battery_w": -1504,
+  "grid_w": 82,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-11-29T07:46:58Z",
+  "sample_time_utc": "2026-11-29T14:06:32Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -20,22 +20,9 @@
     "mins": 130,
     "path": "cold_day_free_window_strict_cap"
   },
-  "next_power_up": {
-    "date": "2026-11-29",
-    "from": "12:00",
-    "to": "13:00",
-    "label": "Happy Hour",
-    "kind": "weekend_happy_hour",
-    "opted_in": true,
-    "booked": true,
-    "account_id": "A-5314B4CC",
-    "session_id": "c4120534-ba78-440a-bf5b-30e3bebbefc1",
-    "tokens": 2,
-    "timezone": "Europe/London",
-    "note": "Ian chose 12-13 on 27 Nov ~15:58 (heating comes on ~midday); Octopus confirmed 'You've chosen this Happy Hour'. Inverter slot set by Sun 01:30 run."
-  },
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:50\u201305:00 @80%/6 kW went 4%\u219280% (~12.1 kWh), 80% ~04:52, ~8 min at cap\n\ud83d\udd0b SOC 65% house ~587 W solar ~0 W; above 10% floor, Happy Hour 12:00\u201313:00 next, no inverter write\n\u26a0\ufe0f Sat: pack at 4% EPS floor ~20:20\u201302:50 (not below)\n\u2600\ufe0f Solcast: Sat 28 actual 0.7 vs 0.75 derated = 93%; last-14-day implied \u00d70.88",
-  "updated": "2026-11-29T07:49:59+00:00",
+  "next_power_up": null,
+  "last_action": "\u26a1 14:00 peak check: SOC 95%, house ~1.3\u20131.5 kW (not sustained heating), solar ~0.2 kW; projected 16:00 ~77% \u2265 75% \u2192 no top-up\n\ud83e\uddf9 Happy Hour 12:00\u201313:00 done, cleared spent slot; overnight 02:50\u201305:00 @80% kept; no Power Down today",
+  "updated": "2026-11-29T14:08:48+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "sun",
@@ -54,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-11-24T04:02:31+00:00",
-      "w": 5682
-    },
     {
       "t": "2026-11-24T04:58:12+00:00",
       "w": 5676
@@ -293,13 +276,13 @@
     {
       "t": "2026-11-29T07:46:58+00:00",
       "w": -657
+    },
+    {
+      "t": "2026-11-29T14:06:32+00:00",
+      "w": -1504
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-11-27T01:02:25+00:00",
-      "soc": 4
-    },
     {
       "t": "2026-11-27T02:18:19+00:00",
       "soc": 6
@@ -415,6 +398,10 @@
     {
       "t": "2026-11-29T07:46:58+00:00",
       "soc": 65
+    },
+    {
+      "t": "2026-11-29T14:06:32+00:00",
+      "soc": 95
     }
   ],
   "booked_power_up": null,
