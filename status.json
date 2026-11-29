@@ -1,34 +1,47 @@
 {
-  "updated_at": "2026-11-28T17:34:51+00:00",
+  "updated_at": "2026-11-29T01:34:13+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 54,
+  "soc_percent": 4,
   "solar_w": 0,
-  "house_w": 423,
-  "battery_w": -518,
-  "grid_w": -7,
+  "house_w": 225,
+  "battery_w": 0,
+  "grid_w": -305,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-11-28T17:31:40Z",
+  "sample_time_utc": "2026-11-29T01:32:27Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
-    "from": "02:20",
+    "from": "02:50",
     "to": "05:00",
-    "percent_limit": 100,
+    "percent_limit": 80,
     "kw": 6,
     "cleared": false,
-    "kwh": 14.9,
-    "mins": 165,
-    "path": "cold_day_100_soc_start"
+    "kwh": 10.3,
+    "mins": 130,
+    "path": "cold_day_free_window_strict_cap"
   },
-  "next_power_up": null,
-  "last_action": "\u26a1 Happy Hour booked: Sun 29 Nov 12:00\u201313:00 GMT (2 tokens, Octopus confirmed)\n\u26a1 17:30 Power Up check: no new Power Up (Gmail; Laura AOL IMAP down)\n\ud83d\udd0b SOC 54%, overnight 02:20\u201305:00 @100% kept (01:30 sizes it, strict cap for Sun Happy Hour)",
-  "updated": "2026-11-28T17:34:51+00:00",
+  "next_power_up": {
+    "date": "2026-11-29",
+    "from": "12:00",
+    "to": "13:00",
+    "label": "Happy Hour",
+    "kind": "weekend_happy_hour",
+    "opted_in": true,
+    "booked": true,
+    "account_id": "A-5314B4CC",
+    "session_id": "c4120534-ba78-440a-bf5b-30e3bebbefc1",
+    "tokens": 2,
+    "timezone": "Europe/London",
+    "note": "Ian chose 12-13 on 27 Nov ~15:58 (heating comes on ~midday); Octopus confirmed 'You've chosen this Happy Hour'. Inverter slot set by Sun 01:30 run."
+  },
+  "last_action": "\ud83c\udf19 01:30 overnight: Happy Hour today 12:00-13:00\n\ud83d\udd0b SOC 4% house ~225 W\n\u2600\ufe0f Cold 9.6C, Solcast x0.70 ~7.9 kWh\n\u26a1 02:50-05:00 @80% (strict cap) + 12:00-13:00 @100%, 14:30 slot cleared",
+  "updated": "2026-11-29T01:34:13+00:00",
   "peak_window": null,
   "weather_tomorrow": {
-    "code": "rain",
-    "label": "Sat 28 Nov: rain, max 9\u00b0C, ~0.8 kWh solar (Solcast \u00d70.70)",
+    "code": "sun",
+    "label": "Sun 29 Nov: sunny spells, max 10\u00b0C, ~7.9 kWh solar (Solcast \u00d70.70)",
     "source": "Solcast Garage+Home \u00d70.70",
-    "day_pv_kwh_derated": 0.75,
+    "day_pv_kwh_derated": 7.89,
     "derate": 0.7
   },
   "last_savings": {
@@ -41,10 +54,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-11-23T01:28:19+00:00",
-      "w": 0
-    },
     {
       "t": "2026-11-23T01:03:01+00:00",
       "w": 0
@@ -280,13 +289,13 @@
     {
       "t": "2026-11-28T17:31:40+00:00",
       "w": -518
+    },
+    {
+      "t": "2026-11-29T01:32:27+00:00",
+      "w": 0
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-11-26T04:02:13+00:00",
-      "soc": 70
-    },
     {
       "t": "2026-11-26T05:02:57+00:00",
       "soc": 99
@@ -402,6 +411,10 @@
     {
       "t": "2026-11-28T17:31:40+00:00",
       "soc": 54
+    },
+    {
+      "t": "2026-11-29T01:32:27+00:00",
+      "soc": 4
     }
   ],
   "booked_power_up": null,
@@ -429,6 +442,6 @@
     "source": "Laura AOL email YES link"
   },
   "free_window_in_progress": false,
-  "weather_note": "Cold/dull, no free window: 100% 02:20-05:00 from 6% reached 99% ~04:57 (~14.9 kWh AC), no hold-at-cap; immersion ~2.9 kW 03:00-04:25 on cheap rate; Fri pack at 4% EPS floor ~17:00-01:15 (house on grid through peak); Solcast Garage+Home x0.70 ~0.75 kWh today; Fri 27 actual 1.6 vs 0.93 derated = 172%; last-14-day 118% (implied x0.77)",
+  "weather_note": "Max 9.6C (<12C, Open-Meteo) cold-day rule, branch (b) free-window day (Happy Hour 12:00-13:00 booked); Solcast Garage+Home x0.70 ~7.9 kWh day (raw 11.3), ~4.9 kWh before noon; strict cap 80% (est ~3 kWh net drain 05:00-12:00 + 5.7 kWh free hour -> ~100% at 13:00); SOC 4% at 01:32 needs ~10.3 kWh, start 02:50 (sized ~03:00 + margin), slot 02:50-05:00 @80% then 12:00-13:00 @100%; stale 14:30-16:00 @75% slot cleared",
   "inverter_clock_offset_note": null
 }
