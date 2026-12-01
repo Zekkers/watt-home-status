@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T07:48:38+00:00",
+  "updated_at": "2026-12-01T14:14:32+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 87,
-  "solar_w": 0,
-  "house_w": 194,
-  "battery_w": -277,
-  "grid_w": -4,
+  "soc_percent": 43,
+  "solar_w": 192,
+  "house_w": 1318,
+  "battery_w": -1327,
+  "grid_w": -3,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-01T07:46:39Z",
+  "sample_time_utc": "2026-12-01T14:06:14Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,9 +21,16 @@
     "path": "no_free_cloudy_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 4%\u219299% (~15.1 kWh), no hold at cap\n\ud83d\udd0b SOC 87% house ~194 W solar ~0 W; 20% floor to 16:00, no inverter write\n\u26a0\ufe0f Mon: pack at 4% EPS floor 20:48\u201302:15 (not below)\n\u2600\ufe0f Solcast: Mon 30 actual 4.3 vs 1.85 derated = 232%; last-14-day implied \u00d70.86",
-  "updated": "2026-12-01T07:48:38+00:00",
-  "peak_window": null,
+  "last_action": "\u26a1 14:00 peak check: SOC 43%, house ~1.0\u20131.5 kW (avg ~1.25 kW last hour, not sustained heating), solar ~0.2 kW; projected 16:00 ~28% < 75% \u2192 wrote top-up 14:45\u201316:00 cap 75% @6 kW\n\ud83c\udf19 Overnight 02:15\u201305:00 @100% kept",
+  "updated": "2026-12-01T14:14:32+00:00",
+  "peak_window": {
+    "date": "2026-12-01",
+    "from": "14:45",
+    "to": "16:00",
+    "target_percent": 75,
+    "applied": true,
+    "reason": "SOC 43% at 14:06, house ~1.25 kW, projected ~28% at 16:00"
+  },
   "weather_tomorrow": {
     "code": "rain",
     "label": "Tue 1 Dec: drizzle, max 13\u00b0C, ~0.5 kWh solar (Solcast \u00d70.70)",
@@ -41,10 +48,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-11-26T07:44:54+00:00",
-      "w": -746
-    },
     {
       "t": "2026-11-26T14:04:29+00:00",
       "w": -1555
@@ -280,13 +283,13 @@
     {
       "t": "2026-12-01T07:46:39+00:00",
       "w": -277
+    },
+    {
+      "t": "2026-12-01T14:06:14+00:00",
+      "w": -1327
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-11-29T04:54:53+00:00",
-      "soc": 80
-    },
     {
       "t": "2026-11-29T05:30:19+00:00",
       "soc": 79
@@ -402,6 +405,10 @@
     {
       "t": "2026-12-01T07:46:39+00:00",
       "soc": 87
+    },
+    {
+      "t": "2026-12-01T14:06:14+00:00",
+      "soc": 43
     }
   ],
   "booked_power_up": null,
