@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T17:34:01+00:00",
+  "updated_at": "2026-12-01T01:32:00+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 58,
+  "soc_percent": 4,
   "solar_w": 0,
-  "house_w": 1462,
-  "battery_w": -1570,
-  "grid_w": 15,
+  "house_w": 241,
+  "battery_w": 0,
+  "grid_w": -312,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-11-30T17:31:21Z",
+  "sample_time_utc": "2026-12-01T01:27:05Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -16,19 +16,19 @@
     "percent_limit": 100,
     "kw": 6,
     "cleared": false,
-    "kwh": 14.8,
+    "kwh": 13.2,
     "mins": 165,
-    "path": "cold_day_100_soc_start"
+    "path": "no_free_cloudy_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\u26a1 17:30 Power Up check Mon 30 Nov: no new Power Up (Gmail; Laura AOL IMAP down)\n\ud83d\udd0b SOC 58%, overnight 02:15\u201305:00 @100% kept (01:30 sizes it)",
-  "updated": "2026-11-30T17:34:01+00:00",
+  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~241 W\n\u2601\ufe0f Mild 13.3C drizzle, Solcast x0.70 ~0.5 kWh\n\u26a1 02:15-05:00 @100%",
+  "updated": "2026-12-01T01:32:00+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
-    "label": "Mon 30 Nov: drizzle, max 12\u00b0C, ~1.9 kWh solar (Solcast \u00d70.70)",
+    "label": "Tue 1 Dec: drizzle, max 13\u00b0C, ~0.5 kWh solar (Solcast \u00d70.70)",
     "source": "Solcast Garage+Home \u00d70.70",
-    "day_pv_kwh_derated": 1.86,
+    "day_pv_kwh_derated": 0.52,
     "derate": 0.7
   },
   "last_savings": {
@@ -41,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-11-25T07:47:35+00:00",
-      "w": -754
-    },
     {
       "t": "2026-11-25T14:02:06+00:00",
       "w": -241
@@ -280,13 +276,13 @@
     {
       "t": "2026-11-30T17:31:21+00:00",
       "w": -1570
+    },
+    {
+      "t": "2026-12-01T01:27:05+00:00",
+      "w": 0
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-11-28T04:01:55+00:00",
-      "soc": 66
-    },
     {
       "t": "2026-11-28T05:02:39+00:00",
       "soc": 99
@@ -402,6 +398,10 @@
     {
       "t": "2026-11-30T17:31:21+00:00",
       "soc": 58
+    },
+    {
+      "t": "2026-12-01T01:27:05+00:00",
+      "soc": 4
     }
   ],
   "booked_power_up": null,
@@ -429,6 +429,6 @@
     "source": "Laura AOL email YES link"
   },
   "free_window_in_progress": false,
-  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 4%->100% by ~05:02 (~14.8 kWh AC vs 13.2 planned, slot ended at cap, no hold); immersion ~2.9 kW 03:00-04:21 on cheap rate; Sun pack at 4% EPS floor 22:37-02:15 (house on grid ~3.6 h); morning house ~0.6-0.8 kW to 07:15 then ~170 W, SOC 90% at 07:49, no PV yet (Solcast x0.70 ~1.9 kWh, starts ~08:30); no Power Up today, 20% floor to 16:00; Sun 29 actual 6.5 vs 7.9 derated = 82%; last-14-day implied x0.79",
+  "weather_note": "Max 13.3C (>=12C, Open-Meteo) so not cold-day rule; warm-day branch, no free window today (no late Octopus mail); Solcast Garage+Home x0.70 = 0.52 kWh (raw 0.74, drizzle) so cloudy full refill, cap 100%; from SOC 4% ~13.2 kWh at 5.15 kW +taper = start 02:15, slot 02:15-05:00 (covers 03:00 immersion); old 14:15-16:00 @75% extra slot cleared",
   "inverter_clock_offset_note": null
 }
