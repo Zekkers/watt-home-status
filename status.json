@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T07:56:04+00:00",
+  "updated_at": "2026-12-04T14:17:22+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 90,
+  "soc_percent": 74,
   "solar_w": 0,
-  "house_w": 162,
-  "battery_w": -227,
-  "grid_w": 0,
+  "house_w": 862,
+  "battery_w": -931,
+  "grid_w": 25,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-04T07:53:47Z",
+  "sample_time_utc": "2026-12-04T14:08:18Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,9 +21,16 @@
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:20\u201305:00 @100%/6 kW went 5%\u219299% (~14.8 kWh vs 13.0), no idle at cap\n\u26a0\ufe0f Thu evening hit 4% EPS at 20:35, house on grid until 02:20 (~2.5 kWh)\n\ud83d\udd0b SOC 90% house ~162 W solar ~0 W; 20% floor to 16:00, no inverter write\n\u2600\ufe0f Solcast: Thu 3 actual 0.3 vs 0.48 derated = 62%; last-14-day implied \u00d70.90",
-  "updated": "2026-12-04T07:56:04+00:00",
-  "peak_window": null,
+  "last_action": "\u26a1 14:00 peak check: SOC 74%, house ~0.85 kW avg last hour (bursts ~2 kW, not sustained heating), solar 0 kW; projected 16:00 ~62% < 75% \u2192 wrote top-up 15:30\u201316:00 cap 75% @6 kW\n\ud83c\udf19 Overnight 02:20\u201305:00 @100% kept\n\ud83d\udcc9 Power Down today 17:00\u201318:00 (144 pts/kWh) \u2014 opted in via Laura's email link; pack ~75% at 16:00 covers it",
+  "updated": "2026-12-04T14:17:22+00:00",
+  "peak_window": {
+    "date": "2026-12-04",
+    "from": "15:30",
+    "to": "16:00",
+    "target_percent": 75,
+    "applied": true,
+    "reason": "SOC 74% at 14:08, house ~0.85 kW avg last hour (bursts ~2 kW), projected ~62% at 16:00"
+  },
   "weather_tomorrow": {
     "code": "fog",
     "label": "Fri 4 Dec: foggy, max 11\u00b0C, ~1.1 kWh solar (Solcast \u00d70.70)",
@@ -41,10 +48,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-11-30T03:51:28+00:00",
-      "w": 5674
-    },
     {
       "t": "2026-11-30T04:26:54+00:00",
       "w": 5675
@@ -280,13 +283,13 @@
     {
       "t": "2026-12-04T07:53:47+00:00",
       "w": -227
+    },
+    {
+      "t": "2026-12-04T14:08:18+00:00",
+      "w": -931
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-02T06:02:45+00:00",
-      "soc": 97
-    },
     {
       "t": "2026-12-02T07:03:29+00:00",
       "soc": 91
@@ -402,6 +405,10 @@
     {
       "t": "2026-12-04T07:53:47+00:00",
       "soc": 90
+    },
+    {
+      "t": "2026-12-04T14:08:18+00:00",
+      "soc": 74
     }
   ],
   "booked_power_up": null,
@@ -420,10 +427,10 @@
     "note": "Ian chose 12-13 on 27 Nov ~15:58 (heating comes on ~midday); Octopus confirmed 'You've chosen this Happy Hour'. Inverter slot set by Sun 01:30 run."
   },
   "booked_power_down": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "from": "17:00",
     "to": "18:00",
-    "points_per_kwh": 234,
+    "points_per_kwh": 144,
     "opted_in": true
   },
   "free_window_in_progress": false,
