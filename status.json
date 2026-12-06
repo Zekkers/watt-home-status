@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:35:30+00:00",
+  "updated_at": "2026-12-06T01:35:42+00:00",
   "timezone": "Europe/London",
   "soc_percent": 4,
   "solar_w": 0,
@@ -11,24 +11,24 @@
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
-    "from": "02:20",
+    "from": "02:15",
     "to": "05:00",
     "percent_limit": 100,
     "kw": 6,
     "cleared": false,
-    "kwh": 13.0,
-    "mins": 160,
+    "kwh": 13.2,
+    "mins": 165,
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~257 W\n\u2601\ufe0f Cold 10.1C overcast, Solcast x0.70 ~1.0 kWh\n\u26a1 02:20-05:00 @100%",
-  "updated": "2026-12-06T01:35:30+00:00",
+  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~257 W\n\u2601\ufe0f Cold 9.6C overcast, Solcast x0.70 ~1.0 kWh\n\u26a1 02:15-05:00 @100%",
+  "updated": "2026-12-06T01:35:42+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
-    "label": "Sat 5 Dec: overcast, max 10\u00b0C, ~1.0 kWh solar (Solcast \u00d70.70)",
+    "label": "Sun 6 Dec: overcast, max 10\u00b0C, ~1.0 kWh solar (Solcast \u00d70.70)",
     "source": "Solcast Garage+Home \u00d70.70",
-    "day_pv_kwh_derated": 0.98,
+    "day_pv_kwh_derated": 1.01,
     "derate": 0.7
   },
   "last_savings": {
@@ -421,6 +421,6 @@
   },
   "booked_power_down": null,
   "free_window_in_progress": false,
-  "weather_note": "Max 10.1C (<12C, Open-Meteo) so COLD-DAY RULE, 100% branch (not sunny: Solcast Garage+Home x0.70 = 0.98 kWh, raw 1.40, overcast; no free window today, no Octopus mail in Gmail; old booked_happy_hour 29 Nov is past); cap 100%; from SOC 5% ~13.0 kWh (12.8 pack + ~0.2 house to start) at 5.15 kW +10 min taper = start 02:20, slot 02:20-05:00 (covers 03:00 immersion); old 15:30-16:00 @75% extra slot cleared",
+  "weather_note": "Max 9.6C (<12C, Open-Meteo) so COLD-DAY RULE, 100% branch (not sunny: Solcast Garage+Home x0.70 = 1.01 kWh, raw 1.44, overcast; no free window today, no new Octopus mail in Gmail; old booked_happy_hour 29 Nov is past); cap 100%; from SOC 4% ~13.2 kWh (13.0 pack + ~0.2 house to start) at 5.15 kW +10 min taper = start 02:15, slot 02:15-05:00 (covers 03:00 immersion); old 15:25-16:00 @75% extra slot cleared",
   "inverter_clock_offset_note": null
 }
