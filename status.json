@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T01:35:42+00:00",
+  "updated_at": "2026-12-06T07:46:09+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 4,
+  "soc_percent": 87,
   "solar_w": 0,
-  "house_w": 257,
-  "battery_w": 0,
-  "grid_w": -338,
+  "house_w": 579,
+  "battery_w": -677,
+  "grid_w": 3,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-06T01:33:54Z",
+  "sample_time_utc": "2026-12-06T07:43:21Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~257 W\n\u2601\ufe0f Cold 9.6C overcast, Solcast x0.70 ~1.0 kWh\n\u26a1 02:15-05:00 @100%",
-  "updated": "2026-12-06T01:35:42+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 5%\u219299% (~14.5 kWh vs 13.2), no idle at cap\n\u26a0\ufe0f Hit 4% EPS ~21:10 Sat, house on grid ~5 h before slot (~3.3 kWh)\n\ud83d\udd0b SOC 87% house ~579 W solar ~0 W; 20% floor to 16:00, no inverter write\n\u2600\ufe0f Solcast: Sat 5 actual 1.2 vs 0.98 derated = 122%; last-14-day implied \u00d70.89",
+  "updated": "2026-12-06T07:46:09+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -41,50 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-01T07:01:06+00:00",
-      "w": -930
-    },
-    {
-      "t": "2026-12-01T07:46:39+00:00",
-      "w": -277
-    },
-    {
-      "t": "2026-12-01T14:06:14+00:00",
-      "w": -1327
-    },
-    {
-      "t": "2026-12-01T14:06:14+00:00",
-      "w": -1327
-    },
-    {
-      "t": "2026-12-01T17:28:40+00:00",
-      "w": -1532
-    },
-    {
-      "t": "2026-12-02T01:24:23+00:00",
-      "w": 0
-    },
-    {
-      "t": "2026-12-02T02:20:03+00:00",
-      "w": 5681
-    },
-    {
-      "t": "2026-12-02T02:45:22+00:00",
-      "w": 5681
-    },
-    {
-      "t": "2026-12-02T03:15:44+00:00",
-      "w": 5668
-    },
-    {
-      "t": "2026-12-02T03:46:06+00:00",
-      "w": 5665
-    },
-    {
-      "t": "2026-12-02T04:16:28+00:00",
-      "w": 5664
-    },
     {
       "t": "2026-12-02T04:46:50+00:00",
       "w": 2512
@@ -280,53 +236,53 @@
     {
       "t": "2026-12-06T01:33:54+00:00",
       "w": 0
+    },
+    {
+      "t": "2026-12-06T02:19:27+00:00",
+      "w": 5682
+    },
+    {
+      "t": "2026-12-06T02:29:34+00:00",
+      "w": 5682
+    },
+    {
+      "t": "2026-12-06T02:59:56+00:00",
+      "w": 5676
+    },
+    {
+      "t": "2026-12-06T03:30:18+00:00",
+      "w": 5676
+    },
+    {
+      "t": "2026-12-06T04:00:40+00:00",
+      "w": 5651
+    },
+    {
+      "t": "2026-12-06T04:31:02+00:00",
+      "w": 5671
+    },
+    {
+      "t": "2026-12-06T04:46:13+00:00",
+      "w": 1087
+    },
+    {
+      "t": "2026-12-06T05:06:28+00:00",
+      "w": -207
+    },
+    {
+      "t": "2026-12-06T06:02:08+00:00",
+      "w": -743
+    },
+    {
+      "t": "2026-12-06T07:02:52+00:00",
+      "w": -1003
+    },
+    {
+      "t": "2026-12-06T07:43:21+00:00",
+      "w": -677
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-03T17:28:21+00:00",
-      "soc": 57
-    },
-    {
-      "t": "2026-12-04T01:29:09+00:00",
-      "soc": 4
-    },
-    {
-      "t": "2026-12-04T02:19:45+00:00",
-      "soc": 5
-    },
-    {
-      "t": "2026-12-04T02:24:49+00:00",
-      "soc": 7
-    },
-    {
-      "t": "2026-12-04T03:00:15+00:00",
-      "soc": 28
-    },
-    {
-      "t": "2026-12-04T03:30:37+00:00",
-      "soc": 48
-    },
-    {
-      "t": "2026-12-04T04:00:59+00:00",
-      "soc": 67
-    },
-    {
-      "t": "2026-12-04T04:36:25+00:00",
-      "soc": 90
-    },
-    {
-      "t": "2026-12-04T04:51:35+00:00",
-      "soc": 99
-    },
-    {
-      "t": "2026-12-04T05:01:43+00:00",
-      "soc": 99
-    },
-    {
-      "t": "2026-12-04T06:02:27+00:00",
-      "soc": 97
-    },
     {
       "t": "2026-12-04T07:03:11+00:00",
       "soc": 92
@@ -402,6 +358,50 @@
     {
       "t": "2026-12-06T01:33:54+00:00",
       "soc": 4
+    },
+    {
+      "t": "2026-12-06T02:19:27+00:00",
+      "soc": 7
+    },
+    {
+      "t": "2026-12-06T02:29:34+00:00",
+      "soc": 13
+    },
+    {
+      "t": "2026-12-06T02:59:56+00:00",
+      "soc": 31
+    },
+    {
+      "t": "2026-12-06T03:30:18+00:00",
+      "soc": 51
+    },
+    {
+      "t": "2026-12-06T04:00:40+00:00",
+      "soc": 70
+    },
+    {
+      "t": "2026-12-06T04:31:02+00:00",
+      "soc": 90
+    },
+    {
+      "t": "2026-12-06T04:46:13+00:00",
+      "soc": 99
+    },
+    {
+      "t": "2026-12-06T05:06:28+00:00",
+      "soc": 99
+    },
+    {
+      "t": "2026-12-06T06:02:08+00:00",
+      "soc": 97
+    },
+    {
+      "t": "2026-12-06T07:02:52+00:00",
+      "soc": 90
+    },
+    {
+      "t": "2026-12-06T07:43:21+00:00",
+      "soc": 87
     }
   ],
   "booked_power_up": null,
@@ -421,6 +421,6 @@
   },
   "booked_power_down": null,
   "free_window_in_progress": false,
-  "weather_note": "Max 9.6C (<12C, Open-Meteo) so COLD-DAY RULE, 100% branch (not sunny: Solcast Garage+Home x0.70 = 1.01 kWh, raw 1.44, overcast; no free window today, no new Octopus mail in Gmail; old booked_happy_hour 29 Nov is past); cap 100%; from SOC 4% ~13.2 kWh (13.0 pack + ~0.2 house to start) at 5.15 kW +10 min taper = start 02:15, slot 02:15-05:00 (covers 03:00 immersion); old 15:25-16:00 @75% extra slot cleared",
+  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 5%->99% by ~04:46 (~14.5 kWh AC vs 13.2 planned; immersion ~2.9 kW 03:00-04:15 on cheap rate, 20.5 kWh import), ~14 min balancing at 99% to 05:00 (still charging ~1.1 kW, no idle-at-cap); Sat evening heavy load (~3 kW bursts 18:40-20:20) ran pack to 4% EPS reserve at ~21:10, house on grid ~5 h to 02:15 (~3.3 kWh at day rate); morning house ~0.5-1.9 kW, SOC 87% at 07:43, no PV yet (Solcast x0.70 ~1.0 kWh overcast); no Power Up today, 20% floor to 16:00; Sat 5 actual 1.2 vs 0.98 derated = 122%; last-14-day implied x0.89",
   "inverter_clock_offset_note": null
 }
