@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T14:08:33+00:00",
+  "updated_at": "2026-12-09T17:26:38+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 72,
+  "soc_percent": 63,
   "solar_w": 0,
-  "house_w": 530,
-  "battery_w": -581,
-  "grid_w": 3,
+  "house_w": 1166,
+  "battery_w": -1466,
+  "grid_w": 50,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-09T14:05:00Z",
+  "sample_time_utc": "2026-12-09T17:22:22Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,16 +21,9 @@
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\u26a1 14:00 peak check: SOC 72%, house ~0.57 kW steady (last 2h 0.52\u20130.72 kW, no heating), solar 0; projected 16:00 ~64% < 75% \u2192 wrote top-up 15:35\u201316:00 cap 75% @6 kW\n\ud83c\udf19 Overnight 02:15\u201305:00 @100% kept\n\ud83d\udcc9 No Power Down today (Gmail + Laura AOL checked)",
-  "updated": "2026-12-09T14:08:33+00:00",
-  "peak_window": {
-    "date": "2026-12-09",
-    "from": "15:35",
-    "to": "16:00",
-    "target_percent": 75,
-    "applied": true,
-    "reason": "SOC 72% at 14:05, house ~0.57 kW (no sustained heating), projected ~64% at 16:00"
-  },
+  "last_action": "\u26a1 17:30 Power Up check Wed 9 Dec: no new Power Up / Happy Hour / Power Down on Gmail (Laura AOL IMAP still SSL EOF)\n\ud83d\udd0b SOC 63%, overnight 02:15\u201305:00 @100% kept (01:30 sizes it)",
+  "updated": "2026-12-09T17:26:38+00:00",
+  "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
     "label": "Wed 9 Dec: drizzle, max 12\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
@@ -48,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-04T07:53:47+00:00",
-      "w": -227
-    },
     {
       "t": "2026-12-04T14:08:18+00:00",
       "w": -931
@@ -287,13 +276,13 @@
     {
       "t": "2026-12-09T14:05:00+00:00",
       "w": -581
+    },
+    {
+      "t": "2026-12-09T17:22:22+00:00",
+      "w": -1466
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-06T17:30:26+00:00",
-      "soc": 48
-    },
     {
       "t": "2026-12-07T01:21:06+00:00",
       "soc": 4
@@ -409,6 +398,10 @@
     {
       "t": "2026-12-09T14:05:00+00:00",
       "soc": 72
+    },
+    {
+      "t": "2026-12-09T17:22:22+00:00",
+      "soc": 63
     }
   ],
   "booked_power_up": null,
