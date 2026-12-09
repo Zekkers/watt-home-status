@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T01:32:08+00:00",
+  "updated_at": "2026-12-09T07:50:19+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 4,
+  "soc_percent": 86,
   "solar_w": 0,
-  "house_w": 168,
-  "battery_w": 0,
-  "grid_w": -237,
+  "house_w": 513,
+  "battery_w": -597,
+  "grid_w": 0,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-09T01:30:54Z",
+  "sample_time_utc": "2026-12-09T07:45:25Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~168 W\n\u2601\ufe0f 12.1C drizzle, Solcast x0.70 ~0.9 kWh\n\u26a1 02:15-05:00 @100%",
-  "updated": "2026-12-09T01:32:08+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 5%\u219299% (~15.1 kWh vs 13.2), no idle at cap\n\u26a0\ufe0f Hit 4% EPS ~20:30 Tue (4th night), house on grid ~5.7 h before slot (~2.8 kWh, post-peak)\n\ud83d\udd0b SOC 86% house ~513 W solar ~0 W; 20% floor to 16:00, no inverter write\n\u2600\ufe0f Solcast: Tue 8 actual 1.4 vs 1.25 derated = 112%; last-14-day implied \u00d70.87",
+  "updated": "2026-12-09T07:50:19+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
@@ -41,42 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-04T02:19:45+00:00",
-      "w": 0
-    },
-    {
-      "t": "2026-12-04T02:24:49+00:00",
-      "w": 5687
-    },
-    {
-      "t": "2026-12-04T03:00:15+00:00",
-      "w": 5675
-    },
-    {
-      "t": "2026-12-04T03:30:37+00:00",
-      "w": 5673
-    },
-    {
-      "t": "2026-12-04T04:00:59+00:00",
-      "w": 5670
-    },
-    {
-      "t": "2026-12-04T04:36:25+00:00",
-      "w": 5672
-    },
-    {
-      "t": "2026-12-04T04:51:35+00:00",
-      "w": 1087
-    },
-    {
-      "t": "2026-12-04T05:01:43+00:00",
-      "w": -205
-    },
-    {
-      "t": "2026-12-04T06:02:27+00:00",
-      "w": -315
-    },
     {
       "t": "2026-12-04T07:03:11+00:00",
       "w": -643
@@ -280,45 +244,45 @@
     {
       "t": "2026-12-09T01:30:54+00:00",
       "w": 0
+    },
+    {
+      "t": "2026-12-09T02:16:27+00:00",
+      "w": 5673
+    },
+    {
+      "t": "2026-12-09T02:31:38+00:00",
+      "w": 5681
+    },
+    {
+      "t": "2026-12-09T03:02:00+00:00",
+      "w": 5676
+    },
+    {
+      "t": "2026-12-09T03:32:22+00:00",
+      "w": 5672
+    },
+    {
+      "t": "2026-12-09T04:33:06+00:00",
+      "w": 5669
+    },
+    {
+      "t": "2026-12-09T04:48:17+00:00",
+      "w": 2513
+    },
+    {
+      "t": "2026-12-09T05:03:28+00:00",
+      "w": -195
+    },
+    {
+      "t": "2026-12-09T06:04:12+00:00",
+      "w": -724
+    },
+    {
+      "t": "2026-12-09T07:45:25+00:00",
+      "w": -597
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-06T02:59:56+00:00",
-      "soc": 31
-    },
-    {
-      "t": "2026-12-06T03:30:18+00:00",
-      "soc": 51
-    },
-    {
-      "t": "2026-12-06T04:00:40+00:00",
-      "soc": 70
-    },
-    {
-      "t": "2026-12-06T04:31:02+00:00",
-      "soc": 90
-    },
-    {
-      "t": "2026-12-06T04:46:13+00:00",
-      "soc": 99
-    },
-    {
-      "t": "2026-12-06T05:06:28+00:00",
-      "soc": 99
-    },
-    {
-      "t": "2026-12-06T06:02:08+00:00",
-      "soc": 97
-    },
-    {
-      "t": "2026-12-06T07:02:52+00:00",
-      "soc": 90
-    },
-    {
-      "t": "2026-12-06T07:43:21+00:00",
-      "soc": 87
-    },
     {
       "t": "2026-12-06T14:02:56+00:00",
       "soc": 66
@@ -402,6 +366,42 @@
     {
       "t": "2026-12-09T01:30:54+00:00",
       "soc": 4
+    },
+    {
+      "t": "2026-12-09T02:16:27+00:00",
+      "soc": 5
+    },
+    {
+      "t": "2026-12-09T02:31:38+00:00",
+      "soc": 13
+    },
+    {
+      "t": "2026-12-09T03:02:00+00:00",
+      "soc": 32
+    },
+    {
+      "t": "2026-12-09T03:32:22+00:00",
+      "soc": 51
+    },
+    {
+      "t": "2026-12-09T04:33:06+00:00",
+      "soc": 90
+    },
+    {
+      "t": "2026-12-09T04:48:17+00:00",
+      "soc": 97
+    },
+    {
+      "t": "2026-12-09T05:03:28+00:00",
+      "soc": 99
+    },
+    {
+      "t": "2026-12-09T06:04:12+00:00",
+      "soc": 97
+    },
+    {
+      "t": "2026-12-09T07:45:25+00:00",
+      "soc": 86
     }
   ],
   "booked_power_up": null,
@@ -427,6 +427,6 @@
     "opted_in": true
   },
   "free_window_in_progress": false,
-  "weather_note": "Max 12.1C (Open-Meteo, drizzle) so WARM branch by 0.1C (cold-day rule not triggered), no free window today: cloudy-day full refill. Solcast Garage+Home x0.70 = 0.87 kWh (raw 1.24); no Octopus mail in zeksie Gmail last 2 days; cap 100%; from SOC 4% ~13.2 kWh at 5.15 kW +10 min taper = start 02:15, slot 02:15-05:00 (covers 03:00 immersion); old 15:25-16:00 @75% extra slot cleared",
+  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 5%->99% by ~04:53 (~15.1 kWh battery charge vs 13.2 planned; immersion ~2.9 kW 03:00-04:30 on cheap rate, ~21 kWh import), still ~1.1 kW at 04:58 so no meaningful idle-at-cap; Tue evening (1.4-7 kW 16:30-20:00) ran pack to 4% EPS at ~20:30 (4th night running), house on grid ~5.7 h to 02:15 (~2.8 kWh, post-peak); Tue 15:25-16:00 @75% top-up held at cap ~12 min (house ~0.6 kW on grid), that slot now cleared; morning house ~0.5-2 kW, SOC 86% at 07:45, no PV yet (Solcast x0.70 ~0.9 kWh); no Power Up today, 20% floor to 16:00, projected ~60% at 16:00 (needed for 16-19 peak, not fat); Tue 8 actual 1.4 vs 1.25 derated = 112%; last-14-day implied x0.87",
   "inverter_clock_offset_note": null
 }
