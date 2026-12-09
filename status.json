@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T07:50:19+00:00",
+  "updated_at": "2026-12-09T14:08:33+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 86,
+  "soc_percent": 72,
   "solar_w": 0,
-  "house_w": 513,
-  "battery_w": -597,
-  "grid_w": 0,
+  "house_w": 530,
+  "battery_w": -581,
+  "grid_w": 3,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-09T07:45:25Z",
+  "sample_time_utc": "2026-12-09T14:05:00Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,9 +21,16 @@
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 5%\u219299% (~15.1 kWh vs 13.2), no idle at cap\n\u26a0\ufe0f Hit 4% EPS ~20:30 Tue (4th night), house on grid ~5.7 h before slot (~2.8 kWh, post-peak)\n\ud83d\udd0b SOC 86% house ~513 W solar ~0 W; 20% floor to 16:00, no inverter write\n\u2600\ufe0f Solcast: Tue 8 actual 1.4 vs 1.25 derated = 112%; last-14-day implied \u00d70.87",
-  "updated": "2026-12-09T07:50:19+00:00",
-  "peak_window": null,
+  "last_action": "\u26a1 14:00 peak check: SOC 72%, house ~0.57 kW steady (last 2h 0.52\u20130.72 kW, no heating), solar 0; projected 16:00 ~64% < 75% \u2192 wrote top-up 15:35\u201316:00 cap 75% @6 kW\n\ud83c\udf19 Overnight 02:15\u201305:00 @100% kept\n\ud83d\udcc9 No Power Down today (Gmail + Laura AOL checked)",
+  "updated": "2026-12-09T14:08:33+00:00",
+  "peak_window": {
+    "date": "2026-12-09",
+    "from": "15:35",
+    "to": "16:00",
+    "target_percent": 75,
+    "applied": true,
+    "reason": "SOC 72% at 14:05, house ~0.57 kW (no sustained heating), projected ~64% at 16:00"
+  },
   "weather_tomorrow": {
     "code": "rain",
     "label": "Wed 9 Dec: drizzle, max 12\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
@@ -41,10 +48,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-04T07:03:11+00:00",
-      "w": -643
-    },
     {
       "t": "2026-12-04T07:53:47+00:00",
       "w": -227
@@ -280,13 +283,13 @@
     {
       "t": "2026-12-09T07:45:25+00:00",
       "w": -597
+    },
+    {
+      "t": "2026-12-09T14:05:00+00:00",
+      "w": -581
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-06T14:02:56+00:00",
-      "soc": 66
-    },
     {
       "t": "2026-12-06T17:30:26+00:00",
       "soc": 48
@@ -402,6 +405,10 @@
     {
       "t": "2026-12-09T07:45:25+00:00",
       "soc": 86
+    },
+    {
+      "t": "2026-12-09T14:05:00+00:00",
+      "soc": 72
     }
   ],
   "booked_power_up": null,
@@ -419,13 +426,7 @@
     "timezone": "Europe/London",
     "note": "Ian chose 12-13 on 27 Nov ~15:58 (heating comes on ~midday); Octopus confirmed 'You've chosen this Happy Hour'. Inverter slot set by Sun 01:30 run."
   },
-  "booked_power_down": {
-    "date": "2026-12-08",
-    "from": "17:00",
-    "to": "18:00",
-    "points_per_kwh": 144,
-    "opted_in": true
-  },
+  "booked_power_down": null,
   "free_window_in_progress": false,
   "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 5%->99% by ~04:53 (~15.1 kWh battery charge vs 13.2 planned; immersion ~2.9 kW 03:00-04:30 on cheap rate, ~21 kWh import), still ~1.1 kW at 04:58 so no meaningful idle-at-cap; Tue evening (1.4-7 kW 16:30-20:00) ran pack to 4% EPS at ~20:30 (4th night running), house on grid ~5.7 h to 02:15 (~2.8 kWh, post-peak); Tue 15:25-16:00 @75% top-up held at cap ~12 min (house ~0.6 kW on grid), that slot now cleared; morning house ~0.5-2 kW, SOC 86% at 07:45, no PV yet (Solcast x0.70 ~0.9 kWh); no Power Up today, 20% floor to 16:00, projected ~60% at 16:00 (needed for 16-19 peak, not fat); Tue 8 actual 1.4 vs 1.25 derated = 112%; last-14-day implied x0.87",
   "inverter_clock_offset_note": null
