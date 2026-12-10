@@ -21,7 +21,7 @@
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\u26a1 14:00 peak check: SOC 59%, house ~1.4 kW sustained since 13:21 (heating; was ~0.6 kW before), solar ~0.3 kW; projected 16:00 ~44% < 75% \u2192 started top-up 14:11\u201316:00 cap 75% @6 kW\n\ud83c\udf19 Overnight 02:25\u201305:00 @100% kept\n\ud83d\udcc9 No Power Down found in Gmail today (Laura AOL IMAP blocked, webmail check pending)",
+  "last_action": "\u26a1 14:00 peak check: SOC 59%, house ~1.4 kW sustained since 13:21 (heating; was ~0.6 kW before), solar ~0.3 kW; projected 16:00 ~44% < 75% \u2192 started top-up 14:11\u201316:00 cap 75% @6 kW\n\ud83c\udf19 Overnight 02:25\u201305:00 @100% kept\n\ud83d\udcc9 No Power Down today (Gmail + Laura AOL webmail checked)",
   "updated": "2026-12-10T14:11:19+00:00",
   "peak_window": {
     "date": "2026-12-10",
