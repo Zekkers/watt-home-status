@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:28:42+00:00",
+  "updated_at": "2026-12-11T23:29:34+00:00",
   "timezone": "Europe/London",
   "soc_percent": 18,
   "solar_w": 0,
@@ -21,8 +21,8 @@
     "path": "cold_day_full_refill"
   },
   "next_power_up": null,
-  "last_action": "\u26a1 Happy Hour booked: Sun 13 Dec 13:00\u201314:00 (Laura opted in)\n\ud83d\udd0b SOC 18% at 23:26, house ~1385 W\n\ud83c\udf19 Overnight 02:25\u201305:00 @100% kept; 01:30 run sizes it",
-  "updated": "2026-12-11T23:28:42+00:00",
+  "last_action": "\ud83d\udcc5 Sun 13 Dec Happy Hour 13:00\u201314:00 opted in (Laura) - logged; slot written on the Sunday morning run\n\u26a1 Inverter untouched: overnight 02:25\u201305:00 @100% + standing 14:11\u201316:00 @75% still set (Sat 01:30 run clears/sizes)",
+  "updated": "2026-12-11T23:29:34+00:00",
   "peak_window": {
     "date": "2026-12-11",
     "from": "14:11",
@@ -422,7 +422,7 @@
     "booked": true,
     "account_id": "A-5314B4CC",
     "timezone": "Europe/London",
-    "note": "Laura opted in for Sun 13 Dec 13:00-14:00 (Ian told Watt 11 Dec ~23:25). Inverter slot set by Sun 01:30 run."
+    "note": "Laura opted in for Sun 13 Dec 13:00-14:00 (told by Ian Fri 11 Dec ~23:27 GMT); session id/tokens not seen. Inverter slot to be written by the Sun 13 Dec 01:30 run (not before)."
   },
   "booked_power_down": null,
   "free_window_in_progress": false,
