@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T07:55:27+00:00",
+  "updated_at": "2026-12-14T14:13:55+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 83,
-  "solar_w": 0,
-  "house_w": 572,
-  "battery_w": -661,
-  "grid_w": 5,
+  "soc_percent": 63,
+  "solar_w": 229,
+  "house_w": 710,
+  "battery_w": -564,
+  "grid_w": 15,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-14T07:52:14Z",
+  "sample_time_utc": "2026-12-14T14:11:48Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,9 +21,16 @@
     "path": "cold_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 5%\u219299% (~14.8 kWh)\n\u26a0\ufe0f Pack hit 4% EPS ~19:13 Sun evening (third drained evening running)\n\ud83d\udd0b SOC 83% house ~572 W solar ~0 W; no inverter write\n\u2600\ufe0f Sun 13 solar 1.9 kWh = 158% of derated; last-14-day implied \u00d70.88",
-  "updated": "2026-12-14T07:55:27+00:00",
-  "peak_window": null,
+  "last_action": "14:00 Mon 14 Dec: house ~0.7 kW (PV ~0.3 kW), SOC 63% at 14:11, projected ~56% at 16:00; wrote 15:20-16:00 cap 75% @6 kW; overnight 02:15-05:00 kept. No Power Down/Octopus mail found in Gmail (AOL IMAP SSL-blocked).\n",
+  "updated": "2026-12-14T14:13:55+00:00",
+  "peak_window": {
+    "date": "2026-12-14",
+    "from": "15:20",
+    "to": "16:00",
+    "target_percent": 75,
+    "applied": true,
+    "reason": "Projected ~56% at 16:00 (63% at 14:11, house ~0.7 kW); top-up to 75% cap"
+  },
   "weather_tomorrow": {
     "code": "rain",
     "label": "Mon 14 Dec: drizzle, max 11.1\u00b0C, ~1.1 kWh solar (Solcast \u00d70.70)",
@@ -41,10 +48,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-09T03:02:00+00:00",
-      "w": 5676
-    },
     {
       "t": "2026-12-09T03:32:22+00:00",
       "w": 5672
@@ -280,13 +283,13 @@
     {
       "t": "2026-12-14T07:52:14+00:00",
       "w": -661
+    },
+    {
+      "t": "2026-12-14T14:11:48+00:00",
+      "w": -564
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-12T04:55:25+00:00",
-      "soc": 99
-    },
     {
       "t": "2026-12-12T05:15:40+00:00",
       "soc": 99
@@ -402,6 +405,10 @@
     {
       "t": "2026-12-14T07:52:14+00:00",
       "soc": 83
+    },
+    {
+      "t": "2026-12-14T14:11:48+00:00",
+      "soc": 63
     }
   ],
   "booked_power_up": null,
