@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T14:13:55+00:00",
+  "updated_at": "2026-12-14T16:00:12+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 63,
-  "solar_w": 229,
-  "house_w": 710,
-  "battery_w": -564,
-  "grid_w": 15,
+  "soc_percent": 75,
+  "solar_w": 0,
+  "house_w": 659,
+  "battery_w": 0,
+  "grid_w": -734,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-14T14:11:48Z",
+  "sample_time_utc": "2026-12-14T15:58:05Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "cold_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "14:00 Mon 14 Dec: house ~0.7 kW (PV ~0.3 kW), SOC 63% at 14:11, projected ~56% at 16:00; wrote 15:20-16:00 cap 75% @6 kW; overnight 02:15-05:00 kept. No Power Down/Octopus mail found in Gmail (AOL IMAP SSL-blocked).\n",
-  "updated": "2026-12-14T14:13:55+00:00",
+  "last_action": "\u2705 Power Down 17:00\u201318:00 opted in (61 pts/kWh + 1 token)\n\ud83d\udd0b SOC 75% at 15:58, top-up ends 16:00, ~9.6 kWh above EPS vs ~1.8 kWh needed\n\ud83c\udfe0 house on battery through the window, no charge slot overlaps",
+  "updated": "2026-12-14T16:00:12+00:00",
   "peak_window": {
     "date": "2026-12-14",
     "from": "15:20",
@@ -291,10 +291,6 @@
   ],
   "soc_series": [
     {
-      "t": "2026-12-12T05:15:40+00:00",
-      "soc": 99
-    },
-    {
       "t": "2026-12-12T06:01:13+00:00",
       "soc": 95
     },
@@ -409,6 +405,10 @@
     {
       "t": "2026-12-14T14:11:48+00:00",
       "soc": 63
+    },
+    {
+      "t": "2026-12-14T15:58:05+00:00",
+      "soc": 75
     }
   ],
   "booked_power_up": null,
@@ -424,7 +424,21 @@
     "timezone": "Europe/London",
     "note": "Laura opted in for Sun 13 Dec 13:00-14:00 (told by Ian Fri 11 Dec ~23:27 GMT); session id/tokens not seen. Inverter slot to be written by the Sun 13 Dec 01:30 run (not before)."
   },
-  "booked_power_down": null,
+  "booked_power_down": {
+    "kind": "power_down",
+    "label": "Power Down",
+    "account_id": "A-5314B4CC",
+    "timezone": "Europe/London",
+    "date": "2026-12-14",
+    "start": "2026-12-14T17:00:00+00:00",
+    "end": "2026-12-14T18:00:00+00:00",
+    "points_per_kwh": 61,
+    "pack_adequate": true,
+    "need_kwh_est": 1.8,
+    "above_eps_kwh": 9.6,
+    "opted_in": true,
+    "opt_in_source": "AOL email YES link + Accept challenge ~16:00"
+  },
   "free_window_in_progress": false,
   "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 5%->99% by ~05:00 (~14.8 kWh to pack vs 13.0 planned; 43 kWh grid import today incl immersion), no idle on grid. Sun 13 left 16:00 at low SOC and hit 4% EPS at ~19:13 (house on grid ~19:13-02:15). SOC 83% at 07:52, load ~0.6-1.2 kW; Solcast x0.70 ~1.1 kWh today; no Power Up today. Sun 13 actual 1.9 kWh = 158% of derated 1.2; last-14-day implied x0.88",
   "inverter_clock_offset_note": null
