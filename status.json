@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T16:00:12+00:00",
+  "updated_at": "2026-12-15T14:11:11+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 75,
-  "solar_w": 0,
-  "house_w": 659,
-  "battery_w": 0,
-  "grid_w": -734,
+  "soc_percent": 86,
+  "solar_w": 195,
+  "house_w": 1119,
+  "battery_w": -1027,
+  "grid_w": -21,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-14T15:58:05Z",
+  "sample_time_utc": "2026-12-15T14:04:03Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -18,24 +18,17 @@
     "cleared": false,
     "kwh": 13.0,
     "mins": 165,
-    "path": "cold_day_plain_100"
+    "path": "warm_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "\u2705 Power Down 17:00\u201318:00 opted in (61 pts/kWh + 1 token)\n\ud83d\udd0b SOC 75% at 15:58, top-up ends 16:00, ~9.6 kWh above EPS vs ~1.8 kWh needed\n\ud83c\udfe0 house on battery through the window, no charge slot overlaps",
-  "updated": "2026-12-14T16:00:12+00:00",
-  "peak_window": {
-    "date": "2026-12-14",
-    "from": "15:20",
-    "to": "16:00",
-    "target_percent": 75,
-    "applied": true,
-    "reason": "Projected ~56% at 16:00 (63% at 14:11, house ~0.7 kW); top-up to 75% cap"
-  },
+  "last_action": "14:00 Tue 15 Dec: no write. SOC 86%, house ~0.25 kW avg last 60 min (1.1 kW at 14:04), projects ~75%+ at 16:00. Power Down tonight 17:00-18:00 found in Laura AOL (58 Octopoints/kWh); opted in (session bf8c90e4). Pack adequate; overnight 02:15-05:00 kept.",
+  "updated": "2026-12-15T14:11:11+00:00",
+  "peak_window": null,
   "weather_tomorrow": {
-    "code": "rain",
-    "label": "Mon 14 Dec: drizzle, max 11.1\u00b0C, ~1.1 kWh solar (Solcast \u00d70.70)",
+    "code": "cloud",
+    "label": "Tue 15 Dec: cloudy, max 13.7\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
     "source": "Solcast Garage+Home \u00d70.70",
-    "day_pv_kwh_derated": 1.1,
+    "day_pv_kwh_derated": 0.9,
     "derate": 0.7
   },
   "last_savings": {
@@ -48,26 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-09T03:32:22+00:00",
-      "w": 5672
-    },
-    {
-      "t": "2026-12-09T04:33:06+00:00",
-      "w": 5669
-    },
-    {
-      "t": "2026-12-09T04:48:17+00:00",
-      "w": 2513
-    },
-    {
-      "t": "2026-12-09T05:03:28+00:00",
-      "w": -195
-    },
-    {
-      "t": "2026-12-09T06:04:12+00:00",
-      "w": -724
-    },
     {
       "t": "2026-12-09T07:45:25+00:00",
       "w": -597
@@ -287,29 +260,29 @@
     {
       "t": "2026-12-14T14:11:48+00:00",
       "w": -564
+    },
+    {
+      "t": "2026-12-15T01:29:58+00:00",
+      "w": 0
+    },
+    {
+      "t": "2026-12-15T07:44:29+00:00",
+      "w": -222
+    },
+    {
+      "t": "2026-12-15T07:44:29+00:00",
+      "w": -222
+    },
+    {
+      "t": "2026-12-15T14:04:03+00:00",
+      "w": -1027
+    },
+    {
+      "t": "2026-12-15T14:04:03+00:00",
+      "w": -1027
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-12T06:01:13+00:00",
-      "soc": 95
-    },
-    {
-      "t": "2026-12-12T07:01:57+00:00",
-      "soc": 88
-    },
-    {
-      "t": "2026-12-12T07:47:29+00:00",
-      "soc": 86
-    },
-    {
-      "t": "2026-12-12T14:07:04+00:00",
-      "soc": 8
-    },
-    {
-      "t": "2026-12-12T17:29:30+00:00",
-      "soc": 56
-    },
     {
       "t": "2026-12-13T01:30:17+00:00",
       "soc": 4
@@ -409,6 +382,26 @@
     {
       "t": "2026-12-14T15:58:05+00:00",
       "soc": 75
+    },
+    {
+      "t": "2026-12-15T01:29:58+00:00",
+      "soc": 4
+    },
+    {
+      "t": "2026-12-15T07:44:29+00:00",
+      "soc": 89
+    },
+    {
+      "t": "2026-12-15T07:44:29+00:00",
+      "soc": 89
+    },
+    {
+      "t": "2026-12-15T14:04:03+00:00",
+      "soc": 86
+    },
+    {
+      "t": "2026-12-15T14:04:03+00:00",
+      "soc": 86
     }
   ],
   "booked_power_up": null,
@@ -429,17 +422,18 @@
     "label": "Power Down",
     "account_id": "A-5314B4CC",
     "timezone": "Europe/London",
-    "date": "2026-12-14",
-    "start": "2026-12-14T17:00:00+00:00",
-    "end": "2026-12-14T18:00:00+00:00",
-    "points_per_kwh": 61,
+    "date": "2026-12-15",
+    "start": "2026-12-15T17:00:00+00:00",
+    "end": "2026-12-15T18:00:00+00:00",
+    "points_per_kwh": 58,
     "pack_adequate": true,
-    "need_kwh_est": 1.8,
-    "above_eps_kwh": 9.6,
+    "need_kwh_est": 1.5,
+    "above_eps_kwh": 10.5,
     "opted_in": true,
-    "opt_in_source": "AOL email YES link + Accept challenge ~16:00"
+    "opt_in_source": "AOL email YES link 14:2x (session bf8c90e4)",
+    "session_id": "bf8c90e4-eb9b-437d-8940-ebcb2a4a4a0d"
   },
   "free_window_in_progress": false,
-  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 5%->99% by ~05:00 (~14.8 kWh to pack vs 13.0 planned; 43 kWh grid import today incl immersion), no idle on grid. Sun 13 left 16:00 at low SOC and hit 4% EPS at ~19:13 (house on grid ~19:13-02:15). SOC 83% at 07:52, load ~0.6-1.2 kW; Solcast x0.70 ~1.1 kWh today; no Power Up today. Sun 13 actual 1.9 kWh = 158% of derated 1.2; last-14-day implied x0.88",
+  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 4%->~99% (~15.2 kWh charged, 42.8 kWh grid import today incl immersion), no idle on grid. Mon 14 left 16:00 at 75% but heavy evening (~6 kW at 19:00) hit 4% EPS by ~00:00 (4th night running). SOC 89% at 07:44, load ~0.15 kW; Solcast x0.70 today; no Power Up. Mon 14 actual 1.8 kWh = 162% of derated 1.1; last-14-day implied x0.89",
   "inverter_clock_offset_note": null
 }
