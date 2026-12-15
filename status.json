@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T01:32:59+00:00",
+  "updated_at": "2026-12-15T07:48:40+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 4,
+  "soc_percent": 89,
   "solar_w": 0,
-  "house_w": 169,
-  "battery_w": 0,
-  "grid_w": -242,
+  "house_w": 146,
+  "battery_w": -222,
+  "grid_w": 5,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-15T01:29:58Z",
+  "sample_time_utc": "2026-12-15T07:44:29Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "warm_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~169 W\n\u2744\ufe0f 13.7C cloudy, Solcast x0.70 ~0.9 kWh\n\u26a1 02:15-05:00 @100%",
-  "updated": "2026-12-15T01:32:59+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 5%\u219299% (~14.8 kWh)\n\u26a0\ufe0f Pack hit 4% EPS ~19:13 Sun evening (third drained evening running)\n\ud83d\udd0b SOC 89% house ~146 W solar ~0 W; no inverter write\n\u2600\ufe0f Sun 13 solar 1.9 kWh = 158% of derated; last-14-day implied \u00d70.88",
+  "updated": "2026-12-15T07:48:40+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -41,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-09T04:33:06+00:00",
-      "w": 5669
-    },
     {
       "t": "2026-12-09T04:48:17+00:00",
       "w": 2513
@@ -280,13 +276,13 @@
     {
       "t": "2026-12-15T01:29:58+00:00",
       "w": 0
+    },
+    {
+      "t": "2026-12-15T07:44:29+00:00",
+      "w": -222
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-12T07:01:57+00:00",
-      "soc": 88
-    },
     {
       "t": "2026-12-12T07:47:29+00:00",
       "soc": 86
@@ -402,6 +398,10 @@
     {
       "t": "2026-12-15T01:29:58+00:00",
       "soc": 4
+    },
+    {
+      "t": "2026-12-15T07:44:29+00:00",
+      "soc": 89
     }
   ],
   "booked_power_up": null,
@@ -433,6 +433,6 @@
     "opt_in_source": "AOL email YES link + Accept challenge ~16:00"
   },
   "free_window_in_progress": false,
-  "weather_note": "Max 13.7C (Open-Meteo, overcast) so warm day, no free window today: plain overnight to 100%. Solcast Garage+Home x0.70 = 0.9 kWh. SOC 4%, house ~170 W: start 02:15 @100% 6 kW; leftover 15:20-16:00 @75% slot cleared. No Octopus mail in zeksie Gmail (3d); AOL webmail not checked this run.",
+  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 5%->99% by ~05:00 (~14.8 kWh to pack vs 13.0 planned; 43 kWh grid import today incl immersion), no idle on grid. Sun 13 left 16:00 at low SOC and hit 4% EPS at ~19:13 (house on grid ~19:13-02:15). SOC 83% at 07:52, load ~0.6-1.2 kW; Solcast x0.70 ~1.1 kWh today; no Power Up today. Sun 13 actual 1.9 kWh = 158% of derated 1.2; last-14-day implied x0.88",
   "inverter_clock_offset_note": null
 }
