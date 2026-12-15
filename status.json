@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:11:05+00:00",
+  "updated_at": "2026-12-15T14:11:11+00:00",
   "timezone": "Europe/London",
   "soc_percent": 86,
   "solar_w": 195,
@@ -22,7 +22,7 @@
   },
   "next_power_up": null,
   "last_action": "14:00 Tue 15 Dec: no write. SOC 86%, house ~0.25 kW avg last 60 min (1.1 kW at 14:04), projects ~75%+ at 16:00. Power Down tonight 17:00-18:00 found in Laura AOL (58 Octopoints/kWh); opted in (session bf8c90e4). Pack adequate; overnight 02:15-05:00 kept.",
-  "updated": "2026-12-15T14:11:05+00:00",
+  "updated": "2026-12-15T14:11:11+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -41,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-09T06:04:12+00:00",
-      "w": -724
-    },
     {
       "t": "2026-12-09T07:45:25+00:00",
       "w": -597
@@ -280,13 +276,13 @@
     {
       "t": "2026-12-15T14:04:03+00:00",
       "w": -1027
+    },
+    {
+      "t": "2026-12-15T14:04:03+00:00",
+      "w": -1027
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-12T17:29:30+00:00",
-      "soc": 56
-    },
     {
       "t": "2026-12-13T01:30:17+00:00",
       "soc": 4
@@ -402,6 +398,10 @@
     {
       "t": "2026-12-15T14:04:03+00:00",
       "soc": 86
+    },
+    {
+      "t": "2026-12-15T14:04:03+00:00",
+      "soc": 86
     }
   ],
   "booked_power_up": null,
@@ -423,16 +423,14 @@
     "account_id": "A-5314B4CC",
     "timezone": "Europe/London",
     "date": "2026-12-15",
-    "start": "2026-12-14T17:00:00+00:00",
-    "end": "2026-12-14T18:00:00+00:00",
-    "points_per_kwh": 61,
+    "start": "2026-12-15T17:00:00+00:00",
+    "end": "2026-12-15T18:00:00+00:00",
+    "points_per_kwh": 58,
     "pack_adequate": true,
-    "need_kwh_est": 1.8,
-    "above_eps_kwh": 9.6,
+    "need_kwh_est": 1.5,
+    "above_eps_kwh": 10.5,
     "opted_in": true,
-    "opt_in_source": "AOL email YES link + Accept challenge ~16:00",
-    "from": "17:00",
-    "to": "18:00",
+    "opt_in_source": "AOL email YES link 14:2x (session bf8c90e4)",
     "session_id": "bf8c90e4-eb9b-437d-8940-ebcb2a4a4a0d"
   },
   "free_window_in_progress": false,
