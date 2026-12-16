@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T14:11:11+00:00",
+  "updated_at": "2026-12-16T07:54:32+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 86,
-  "solar_w": 195,
-  "house_w": 1119,
-  "battery_w": -1027,
-  "grid_w": -21,
+  "soc_percent": 89,
+  "solar_w": 0,
+  "house_w": 153,
+  "battery_w": -231,
+  "grid_w": -4,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-15T14:04:03Z",
+  "sample_time_utc": "2026-12-16T07:51:55Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "warm_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "14:00 Tue 15 Dec: no write. SOC 86%, house ~0.25 kW avg last 60 min (1.1 kW at 14:04), projects ~75%+ at 16:00. Power Down tonight 17:00-18:00 found in Laura AOL (58 Octopoints/kWh); opted in (session bf8c90e4). Pack adequate; overnight 02:15-05:00 kept.",
-  "updated": "2026-12-15T14:11:11+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 4%\u2192~99% (~15.2 kWh)\n\u26a0\ufe0f Pack hit 4% EPS again Mon night (4th evening running)\n\ud83d\udd0b SOC 89% house ~153 W solar ~0 W; no inverter write\n\u2600\ufe0f Mon 14 solar 1.8 kWh = 162% of derated; last-14-day implied \u00d70.89",
+  "updated": "2026-12-16T07:54:32+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -41,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-09T07:45:25+00:00",
-      "w": -597
-    },
     {
       "t": "2026-12-09T14:05:00+00:00",
       "w": -581
@@ -280,13 +276,13 @@
     {
       "t": "2026-12-15T14:04:03+00:00",
       "w": -1027
+    },
+    {
+      "t": "2026-12-16T07:51:55+00:00",
+      "w": -231
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-13T01:30:17+00:00",
-      "soc": 4
-    },
     {
       "t": "2026-12-13T02:31:01+00:00",
       "soc": 4
@@ -402,6 +398,10 @@
     {
       "t": "2026-12-15T14:04:03+00:00",
       "soc": 86
+    },
+    {
+      "t": "2026-12-16T07:51:55+00:00",
+      "soc": 89
     }
   ],
   "booked_power_up": null,
