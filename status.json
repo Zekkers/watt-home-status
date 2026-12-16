@@ -417,7 +417,14 @@
     "timezone": "Europe/London",
     "note": "Laura opted in for Sun 13 Dec 13:00-14:00 (told by Ian Fri 11 Dec ~23:27 GMT); session id/tokens not seen. Inverter slot to be written by the Sun 13 Dec 01:30 run (not before)."
   },
-  "booked_power_down": null,
+  "booked_power_down": {
+    "date": "2026-12-16",
+    "from": "17:00",
+    "to": "18:00",
+    "opted_in": true,
+    "points_per_kwh": 57,
+    "session_id": "5f2f96d8-0564-4365-8c94-458e04e5cefc"
+  },
   "free_window_in_progress": false,
   "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 4%->99% by ~05:04 (~15.2 kWh AC charge, 20.3 kWh import incl immersion). Tue night hit 4% EPS ~22:30 (grid to 02:15, ~0.3 kW). SOC 89% at 07:52, load ~0.15 kW; no 01:30 forecast logged for 16 Dec; no Power Up. Tue 15 solar 2.1 kWh = 241% of derated 0.87; last-14-day implied x1.12",
   "inverter_clock_offset_note": null
