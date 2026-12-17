@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T01:35:03+00:00",
+  "updated_at": "2026-12-17T07:51:54+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 4,
+  "soc_percent": 85,
   "solar_w": 0,
-  "house_w": 151,
-  "battery_w": 0,
-  "grid_w": -223,
+  "house_w": 591,
+  "battery_w": -678,
+  "grid_w": -6,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-17T01:29:39Z",
+  "sample_time_utc": "2026-12-17T07:49:13Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "warm_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~151 W\n\u2744\ufe0f 8.5C cold, Solcast x0.70 ~5.0 kWh\n\u26a1 02:15-05:00 @100% (kept)",
-  "updated": "2026-12-17T01:35:03+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 4%\u2192~99% (~15 kWh)\n\u26a0\ufe0f Pack hit 4% EPS Wed night ~21:30 (grid to 02:15)\n\ud83d\udd0b SOC 85% house ~591 W solar ~0 W; no inverter write\n\u2600\ufe0f Wed 16 solar 1.2 kWh, no forecast logged; last-14-day implied \u00d71.01",
+  "updated": "2026-12-17T07:51:54+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -41,34 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-10T02:23:53+00:00",
-      "w": -224
-    },
-    {
-      "t": "2026-12-10T02:54:15+00:00",
-      "w": 5681
-    },
-    {
-      "t": "2026-12-10T03:24:37+00:00",
-      "w": 5672
-    },
-    {
-      "t": "2026-12-10T04:00:03+00:00",
-      "w": 5667
-    },
-    {
-      "t": "2026-12-10T04:30:25+00:00",
-      "w": 5672
-    },
-    {
-      "t": "2026-12-10T04:50:40+00:00",
-      "w": 1087
-    },
-    {
-      "t": "2026-12-10T05:05:51+00:00",
-      "w": -202
-    },
     {
       "t": "2026-12-10T06:01:31+00:00",
       "w": -912
@@ -280,37 +252,37 @@
     {
       "t": "2026-12-17T01:29:39+00:00",
       "w": 0
+    },
+    {
+      "t": "2026-12-16T02:33:04+00:00",
+      "w": 5683
+    },
+    {
+      "t": "2026-12-16T03:03:26+00:00",
+      "w": 5677
+    },
+    {
+      "t": "2026-12-16T04:04:10+00:00",
+      "w": 5670
+    },
+    {
+      "t": "2026-12-16T04:34:32+00:00",
+      "w": 5673
+    },
+    {
+      "t": "2026-12-16T06:05:38+00:00",
+      "w": -233
+    },
+    {
+      "t": "2026-12-16T07:06:22+00:00",
+      "w": -588
+    },
+    {
+      "t": "2026-12-17T07:49:13+00:00",
+      "w": -678
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-13T04:02:07+00:00",
-      "soc": 59
-    },
-    {
-      "t": "2026-12-13T04:32:29+00:00",
-      "soc": 79
-    },
-    {
-      "t": "2026-12-13T04:57:47+00:00",
-      "soc": 95
-    },
-    {
-      "t": "2026-12-13T05:33:13+00:00",
-      "soc": 94
-    },
-    {
-      "t": "2026-12-13T06:33:57+00:00",
-      "soc": 87
-    },
-    {
-      "t": "2026-12-13T07:04:19+00:00",
-      "soc": 83
-    },
-    {
-      "t": "2026-12-13T07:49:52+00:00",
-      "soc": 78
-    },
     {
       "t": "2026-12-13T14:09:26+00:00",
       "soc": 91
@@ -402,6 +374,34 @@
     {
       "t": "2026-12-17T01:29:39+00:00",
       "soc": 4
+    },
+    {
+      "t": "2026-12-16T02:33:04+00:00",
+      "soc": 14
+    },
+    {
+      "t": "2026-12-16T03:03:26+00:00",
+      "soc": 33
+    },
+    {
+      "t": "2026-12-16T04:04:10+00:00",
+      "soc": 72
+    },
+    {
+      "t": "2026-12-16T04:34:32+00:00",
+      "soc": 91
+    },
+    {
+      "t": "2026-12-16T06:05:38+00:00",
+      "soc": 95
+    },
+    {
+      "t": "2026-12-16T07:06:22+00:00",
+      "soc": 91
+    },
+    {
+      "t": "2026-12-17T07:49:13+00:00",
+      "soc": 85
     }
   ],
   "booked_power_up": null,
@@ -426,6 +426,6 @@
     "session_id": "5f2f96d8-0564-4365-8c94-458e04e5cefc"
   },
   "free_window_in_progress": false,
-  "weather_note": "Max 8.5C (Open-Meteo) so cold day; derated PV 5.0 kWh < 8 so no sunny cap, no free window today: overnight to 100%. Solcast Garage+Home x0.70 = 5.0 kWh. SOC 4%, house ~150 W: 02:15-05:00 @100% 6 kW (existing slot kept, no write). No Power Up/Happy Hour mail in zeksie Gmail or Laura AOL webmail (only Power Down FYIs 15/16 Dec).",
+  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 4%->99% by ~05:00 (~15 kWh AC, immersion ~2.9 kW 03:00-04:25). Wed night hit 4% EPS ~21:30 (grid to 02:15). SOC 86% at 07:34, load ~0.6 kW; no Power Up. Wed 16 solar 1.2 kWh, no forecast logged; last-14-day implied x1.01",
   "inverter_clock_offset_note": null
 }
