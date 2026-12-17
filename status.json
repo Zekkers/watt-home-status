@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T14:12:26+00:00",
+  "updated_at": "2026-12-17T01:34:52+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 83,
+  "soc_percent": 4,
   "solar_w": 0,
-  "house_w": 300,
-  "battery_w": -392,
-  "grid_w": -7,
+  "house_w": 151,
+  "battery_w": 0,
+  "grid_w": -223,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-16T14:06:25Z",
+  "sample_time_utc": "2026-12-17T01:29:39Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "warm_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "14:00 Wed 16 Dec: no write. SOC 83%, house ~0.35 kW avg last 60 min, PV 0, projects ~78% at 16:00. No same-day Power Down (Gmail, Laura AOL webmail: latest Octopus 15 Dec). Overnight 02:15-05:00 kept.",
-  "updated": "2026-12-16T14:12:26+00:00",
+  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~151 W\n\u2744\ufe0f 13.7C cloudy, Solcast x0.70 ~0.9 kWh\n\u26a1 02:15-05:00 @100%",
+  "updated": "2026-12-17T01:34:52+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -41,10 +41,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-10T01:33:17+00:00",
-      "w": -230
-    },
     {
       "t": "2026-12-10T02:23:53+00:00",
       "w": -224
@@ -280,13 +276,13 @@
     {
       "t": "2026-12-16T14:06:25+00:00",
       "w": -392
+    },
+    {
+      "t": "2026-12-17T01:29:39+00:00",
+      "w": 0
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-13T03:31:45+00:00",
-      "soc": 40
-    },
     {
       "t": "2026-12-13T04:02:07+00:00",
       "soc": 59
@@ -402,6 +398,10 @@
     {
       "t": "2026-12-16T14:06:25+00:00",
       "soc": 83
+    },
+    {
+      "t": "2026-12-17T01:29:39+00:00",
+      "soc": 4
     }
   ],
   "booked_power_up": null,
@@ -426,6 +426,6 @@
     "session_id": "5f2f96d8-0564-4365-8c94-458e04e5cefc"
   },
   "free_window_in_progress": false,
-  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 4%->99% by ~05:04 (~15.2 kWh AC charge, 20.3 kWh import incl immersion). Tue night hit 4% EPS ~22:30 (grid to 02:15, ~0.3 kW). SOC 89% at 07:52, load ~0.15 kW; no 01:30 forecast logged for 16 Dec; no Power Up. Tue 15 solar 2.1 kWh = 241% of derated 0.87; last-14-day implied x1.12",
+  "weather_note": "Max 13.7C (Open-Meteo, overcast) so warm day, no free window today: plain overnight to 100%. Solcast Garage+Home x0.70 = 0.9 kWh. SOC 4%, house ~170 W: start 02:15 @100% 6 kW; leftover 15:20-16:00 @75% slot cleared. No Octopus mail in zeksie Gmail (3d); AOL webmail not checked this run.",
   "inverter_clock_offset_note": null
 }
