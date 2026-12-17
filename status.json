@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:34:52+00:00",
+  "updated_at": "2026-12-17T01:35:03+00:00",
   "timezone": "Europe/London",
   "soc_percent": 4,
   "solar_w": 0,
@@ -21,14 +21,14 @@
     "path": "warm_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~151 W\n\u2744\ufe0f 13.7C cloudy, Solcast x0.70 ~0.9 kWh\n\u26a1 02:15-05:00 @100%",
-  "updated": "2026-12-17T01:34:52+00:00",
+  "last_action": "\ud83c\udf19 01:30 overnight: no free window today\n\ud83d\udd0b SOC 4% house ~151 W\n\u2744\ufe0f 8.5C cold, Solcast x0.70 ~5.0 kWh\n\u26a1 02:15-05:00 @100% (kept)",
+  "updated": "2026-12-17T01:35:03+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
-    "label": "Tue 15 Dec: cloudy, max 13.7\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
+    "label": "Thu 17 Dec: cloudy, light rain, max 8.5\u00b0C, ~5.0 kWh solar (Solcast \u00d70.70)",
     "source": "Solcast Garage+Home \u00d70.70",
-    "day_pv_kwh_derated": 0.9,
+    "day_pv_kwh_derated": 5.0,
     "derate": 0.7
   },
   "last_savings": {
@@ -426,6 +426,6 @@
     "session_id": "5f2f96d8-0564-4365-8c94-458e04e5cefc"
   },
   "free_window_in_progress": false,
-  "weather_note": "Max 13.7C (Open-Meteo, overcast) so warm day, no free window today: plain overnight to 100%. Solcast Garage+Home x0.70 = 0.9 kWh. SOC 4%, house ~170 W: start 02:15 @100% 6 kW; leftover 15:20-16:00 @75% slot cleared. No Octopus mail in zeksie Gmail (3d); AOL webmail not checked this run.",
+  "weather_note": "Max 8.5C (Open-Meteo) so cold day; derated PV 5.0 kWh < 8 so no sunny cap, no free window today: overnight to 100%. Solcast Garage+Home x0.70 = 5.0 kWh. SOC 4%, house ~150 W: 02:15-05:00 @100% 6 kW (existing slot kept, no write). No Power Up/Happy Hour mail in zeksie Gmail or Laura AOL webmail (only Power Down FYIs 15/16 Dec).",
   "inverter_clock_offset_note": null
 }
