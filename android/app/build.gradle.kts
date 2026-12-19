@@ -89,6 +89,9 @@ android {
     }
     kotlinOptions {
         jvmTarget = "17"
+        // Zero warnings: a Kotlin compiler warning fails the build, locally
+        // (tools/check.sh) and in CI. Fix the cause instead of adding @Suppress.
+        allWarningsAsErrors = true
     }
     buildFeatures {
         compose = true

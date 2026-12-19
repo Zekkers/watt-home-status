@@ -1,0 +1,48 @@
+#!/bin/sh
+# Pre-push gate for watt-home-status.
+#
+# Runs tools/check.sh before a push. A push that changes only status.json or
+# Markdown (the scheduled status updates) skips the Android build and runs
+# the repo rules only.
+#
+# Install once per clone. This does not change git config:
+#   ln -sfn "$(git rev-parse --show-toplevel)/tools/hooks/pre-push" "$(git rev-parse --git-path hooks)/pre-push"
+# Bypass once with: git push --no-verify
+set -u
+root=$(git rev-parse --show-toplevel) || exit 1
+zero=0000000000000000000000000000000000000000
+status=0
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+    [ -n "${local_sha:-}" ] || continue
+    [ "$local_sha" = "$zero" ] && continue
+
+    if [ "$remote_sha" = "$zero" ]; then
+        base=$(git merge-base "$local_sha" origin/main 2>/dev/null || true)
+    else
+        base=$remote_sha
+    fi
+    if [ -n "${base:-}" ]; then
+        changed=$(git diff --name-only "$base" "$local_sha")
+    else
+        changed="android/"
+    fi
+    app_changed=$(printf '%s\n' "$changed" | grep -E -v '(^status\.json$|\.md$|^$)' || true)
+
+    if [ -z "$app_changed" ]; then
+        echo "pre-push: $local_ref changes only status.json or docs; repo rules only"
+        if ! (cd "$root" && WATT_CHECK_SKIP_ANDROID=1 ./tools/check.sh); then
+            status=1
+        fi
+        continue
+    fi
+
+    echo "pre-push: running tools/check.sh for $local_ref"
+    if (cd "$root" && ./tools/check.sh); then
+        echo "pre-push: ok $local_ref"
+    else
+        echo "pre-push: FAIL tools/check.sh failed; push rejected." >&2
+        status=1
+    fi
+done
+exit $status
