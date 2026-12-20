@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T14:23:28+00:00",
+  "updated_at": "2026-12-20T17:29:23+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 35,
+  "soc_percent": 46,
   "solar_w": 0,
-  "house_w": 1534,
-  "battery_w": 5681,
-  "grid_w": -7616,
+  "house_w": 2945,
+  "battery_w": -3114,
+  "grid_w": 18,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-20T14:20:58Z",
+  "sample_time_utc": "2026-12-20T17:28:14Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,8 +21,8 @@
     "path": "cold_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "14:00 Sun 20 Dec: top-up written. SOC 37% at 14:00, house ~1.5 kW avg last 30 min (~1.9 kW last 60 min, heating), PV ~0, projected ~10-15% at 16:00, so high draw: started 14:17-16:00 @75%/6 kW (POST 201, read back OK; charging ~5.7 kW at 14:21, SOC 35%). Overnight 02:15-05:00 @100% kept. No same-day Power Down (zeksie Gmail; Laura AOL webmail blocked, read-only IMAP: newest Octopus 16 Dec).",
-  "updated": "2026-12-20T14:23:28+00:00",
+  "last_action": "17:30 Sun 20 Dec: no write. No new Octopus Power Up / Happy Hour / Power Down mail (zeksie Gmail; Laura AOL webmail blocked, read-only IMAP: newest Octopus 16 Dec Power Down). SOC 46% at 17:28 GMT, house ~2.9 kW, battery discharging ~3.1 kW. Overnight 02:15-05:00 @100% kept (below cap). next_power_up null.",
+  "updated": "2026-12-20T17:29:23+00:00",
   "peak_window": {
     "date": "2026-12-20",
     "from": "14:17",
@@ -33,8 +33,8 @@
   },
   "weather_tomorrow": {
     "code": "rain",
-    "label": "Sun 20 Dec: rain, max 7.7\u00b0C, ~0.5 kWh solar (Solcast \u00d70.70)",
-    "source": "Solcast Garage+Home \u00d70.70",
+    "label": "Sun 20 Dec: rain, max 7.7°C, ~0.5 kWh solar (Solcast ×0.70)",
+    "source": "Solcast Garage+Home ×0.70",
     "day_pv_kwh_derated": 0.48,
     "derate": 0.7
   },
@@ -43,7 +43,7 @@
     "kwh_extra": null,
     "percent_extra": null,
     "kind": "power_up",
-    "window_label": "21 Jul\u20131 Aug 2026 (9 sessions)",
+    "window_label": "21 Jul–1 Aug 2026 (9 sessions)",
     "source": "results_email",
     "at": "2026-08-13T15:33:56+01:00"
   },
@@ -287,6 +287,10 @@
     {
       "t": "2026-12-20T14:20:58+00:00",
       "w": 5681
+    },
+    {
+      "t": "2026-12-20T17:28:14+00:00",
+      "w": -3114
     }
   ],
   "soc_series": [
@@ -409,6 +413,10 @@
     {
       "t": "2026-12-20T14:20:58+00:00",
       "soc": 35
+    },
+    {
+      "t": "2026-12-20T17:28:14+00:00",
+      "soc": 46
     }
   ],
   "booked_power_up": null,
