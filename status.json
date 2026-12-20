@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T17:34:58+00:00",
+  "updated_at": "2026-12-20T01:33:15+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 65,
+  "soc_percent": 4,
   "solar_w": 0,
-  "house_w": 932,
-  "battery_w": -1057,
-  "grid_w": 7,
+  "house_w": 231,
+  "battery_w": 0,
+  "grid_w": -307,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-19T17:30:56Z",
+  "sample_time_utc": "2026-12-20T01:31:43Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,21 +21,14 @@
     "path": "cold_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "17:30 Sat 19 Dec: no write. No new Octopus Power Up / Happy Hour / Power Down mail (zeksie Gmail, Laura AOL webmail: latest Octopus 16 Dec Power Down). SOC 65% at 17:30, house ~0.9 kW, battery discharging ~1.1 kW. Overnight 02:15-05:00 @100% kept (below cap). next_power_up null.",
-  "updated": "2026-12-19T17:34:58+00:00",
-  "peak_window": {
-    "date": "2026-12-19",
-    "from": "15:25",
-    "to": "16:00",
-    "target_percent": 75,
-    "applied": true,
-    "reason": "SOC 73% at 14:08, house ~1.3 kW, PV ~0.3 kW, projected ~58-60% at 16:00; late top-up to reach 75% by 16:00"
-  },
+  "last_action": "01:30 Sun 20 Dec overnight: no free window today. SOC 4% house ~231 W. 7.7C rain, Solcast x0.70 ~0.5 kWh. Cold-day plain 100%: 02:15-05:00 @100% kept; cleared 15:25-16:00 @75%. next_power_up null.",
+  "updated": "2026-12-20T01:33:15+00:00",
+  "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
-    "label": "Sat 19 Dec: drizzle, max 8.9°C, ~3.5 kWh solar (Solcast ×0.70)",
-    "source": "Solcast Garage+Home ×0.70",
-    "day_pv_kwh_derated": 3.52,
+    "label": "Sun 20 Dec: rain, max 7.7\u00b0C, ~0.5 kWh solar (Solcast \u00d70.70)",
+    "source": "Solcast Garage+Home \u00d70.70",
+    "day_pv_kwh_derated": 0.48,
     "derate": 0.7
   },
   "last_savings": {
@@ -43,19 +36,11 @@
     "kwh_extra": null,
     "percent_extra": null,
     "kind": "power_up",
-    "window_label": "21 Jul–1 Aug 2026 (9 sessions)",
+    "window_label": "21 Jul\u20131 Aug 2026 (9 sessions)",
     "source": "results_email",
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-13T06:33:57+00:00",
-      "w": -1304
-    },
-    {
-      "t": "2026-12-13T07:04:19+00:00",
-      "w": -1217
-    },
     {
       "t": "2026-12-13T07:49:52+00:00",
       "w": -584
@@ -291,17 +276,13 @@
     {
       "t": "2026-12-19T17:30:56+00:00",
       "w": -1057
+    },
+    {
+      "t": "2026-12-20T01:31:43+00:00",
+      "w": 0
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-16T07:06:22+00:00",
-      "soc": 91
-    },
-    {
-      "t": "2026-12-17T07:49:13+00:00",
-      "soc": 85
-    },
     {
       "t": "2026-12-17T14:03:44+00:00",
       "soc": 99
@@ -417,6 +398,10 @@
     {
       "t": "2026-12-19T17:30:56+00:00",
       "soc": 65
+    },
+    {
+      "t": "2026-12-20T01:31:43+00:00",
+      "soc": 4
     }
   ],
   "booked_power_up": null,
@@ -434,6 +419,6 @@
   },
   "booked_power_down": null,
   "free_window_in_progress": false,
-  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 4%->100% by ~05:00 (~15.0 kWh to pack vs 13.0 planned, 21.5 kWh import incl immersion), full right at slot end, no hold-at-cap. Fri 18 evening hit 4% EPS ~22:42 (grid to 02:15). SOC 83% at 07:44, house ~0.6 kW, PV 0; no Power Up, 20% floor at 16:00. Fri 18 solar 2.5 vs 1.95 derated = 128%; last-14-day implied x0.91",
+  "weather_note": "Max 7.7C (Open-Meteo, rain, 11.1 mm) so COLD-DAY rule, plain 100% branch (no free window today; booked Happy Hour is Sun 13 Dec, already past; derated PV ~0.5 kWh, not the sunny-cold exception). Solcast Garage+Home \u00d70.70 = 0.48 kWh. From SOC 4% (house ~231 W) ~13 kWh at 5.15 kW + taper = start 02:15, slot 02:15-05:00 @100% 6 kW already set; cleared leftover 15:25-16:00 @75% slot. No late Octopus Power Up / Happy Hour mail in zeksie Gmail; Laura AOL webmail blocked (ERR_BLOCKED_BY_RESPONSE), IMAP read-only of hello@octopus.energy found nothing after the 16 Dec Power Down.",
   "inverter_clock_offset_note": null
 }
