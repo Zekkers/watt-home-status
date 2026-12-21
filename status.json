@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T17:29:23+00:00",
+  "updated_at": "2026-12-21T01:33:28+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 46,
+  "soc_percent": 4,
   "solar_w": 0,
-  "house_w": 2945,
-  "battery_w": -3114,
-  "grid_w": 18,
+  "house_w": 142,
+  "battery_w": 0,
+  "grid_w": -212,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-20T17:28:14Z",
+  "sample_time_utc": "2026-12-21T01:29:01Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,21 +21,14 @@
     "path": "cold_day_plain_100"
   },
   "next_power_up": null,
-  "last_action": "17:30 Sun 20 Dec: no write. No new Octopus Power Up / Happy Hour / Power Down mail (zeksie Gmail; Laura AOL webmail blocked, read-only IMAP: newest Octopus 16 Dec Power Down). SOC 46% at 17:28 GMT, house ~2.9 kW, battery discharging ~3.1 kW. Overnight 02:15-05:00 @100% kept (below cap). next_power_up null.",
-  "updated": "2026-12-20T17:29:23+00:00",
-  "peak_window": {
-    "date": "2026-12-20",
-    "from": "14:17",
-    "to": "16:00",
-    "target_percent": 75,
-    "applied": true,
-    "reason": "SOC 37% at 14:00, house ~1.5 kW avg last 30 min (~1.9 kW last 60 min, heating), PV ~0, projected ~10-15% at 16:00; high draw so started now"
-  },
+  "last_action": "01:30 Mon 21 Dec overnight: no free window today. SOC 4% house ~142 W. Cold day max 7.1\u00b0C rain, Solcast \u00d70.70 ~0.8 kWh, plain 100%. Kept 02:15-05:00 @100%/6 kW; cleared leftover 14:17-16:00 @75%. next_power_up null.",
+  "updated": "2026-12-21T01:33:28+00:00",
+  "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
-    "label": "Sun 20 Dec: rain, max 7.7°C, ~0.5 kWh solar (Solcast ×0.70)",
-    "source": "Solcast Garage+Home ×0.70",
-    "day_pv_kwh_derated": 0.48,
+    "label": "Mon 21 Dec: rain, max 7.1\u00b0C, ~0.8 kWh solar (Solcast \u00d70.70)",
+    "source": "Solcast Garage+Home \u00d70.70",
+    "day_pv_kwh_derated": 0.83,
     "derate": 0.7
   },
   "last_savings": {
@@ -43,19 +36,11 @@
     "kwh_extra": null,
     "percent_extra": null,
     "kind": "power_up",
-    "window_label": "21 Jul–1 Aug 2026 (9 sessions)",
+    "window_label": "21 Jul\u20131 Aug 2026 (9 sessions)",
     "source": "results_email",
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-14T07:06:41+00:00",
-      "w": -1093
-    },
-    {
-      "t": "2026-12-14T07:52:14+00:00",
-      "w": -661
-    },
     {
       "t": "2026-12-14T14:11:48+00:00",
       "w": -564
@@ -291,17 +276,13 @@
     {
       "t": "2026-12-20T17:28:14+00:00",
       "w": -3114
+    },
+    {
+      "t": "2026-12-21T01:29:01+00:00",
+      "w": 0
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-18T06:05:18+00:00",
-      "soc": 96
-    },
-    {
-      "t": "2026-12-18T07:06:02+00:00",
-      "soc": 92
-    },
     {
       "t": "2026-12-18T07:46:32+00:00",
       "soc": 89
@@ -417,6 +398,10 @@
     {
       "t": "2026-12-20T17:28:14+00:00",
       "soc": 46
+    },
+    {
+      "t": "2026-12-21T01:29:01+00:00",
+      "soc": 4
     }
   ],
   "booked_power_up": null,
@@ -434,6 +419,6 @@
   },
   "booked_power_down": null,
   "free_window_in_progress": false,
-  "weather_note": "Overnight 02:15-05:00 @100%/6 kW went 4%->99% by ~04:54 (~15.2 kWh to pack vs 13.0 planned, 22.1 kWh import incl immersion from ~03:00). No hold-at-cap. Sat 19 evening hit 4% EPS ~22:19. SOC 87% at 07:51, house ~515 W, PV 0. Sat 19 solar 4.5 vs 3.53 derated (127%); 14-day implied x0.93. No Power Up today.",
+  "weather_note": "Max 7.1\u00b0C (Open-Meteo, rain) so COLD-DAY rule, plain 100% branch (no free window today; sunny-cold exception needs derated PV over ~8 kWh). Solcast Garage+Home 1.18 kWh \u00d70.70 = 0.83 kWh. From SOC 4% (house ~142 W) ~13.0 kWh at 5.15 kW + taper = start 02:15, slot 02:15-05:00 @100% 6 kW kept; leftover 14:17-16:00 @75% cleared. No late Octopus Power Up / Happy Hour mail in zeksie Gmail or Laura AOL (IMAP read-only, newest Octopus 16 Dec Power Down).",
   "inverter_clock_offset_note": null
 }
