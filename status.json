@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T07:54:01+00:00",
+  "updated_at": "2026-12-22T14:11:05+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 4,
-  "solar_w": 0,
-  "house_w": 184,
-  "battery_w": 0,
-  "grid_w": -243,
-  "inverter_status": "Lost",
-  "sample_time_utc": "2026-12-22T00:55:58Z",
+  "soc_percent": 99,
+  "solar_w": 241,
+  "house_w": 300,
+  "battery_w": 129,
+  "grid_w": 18,
+  "inverter_status": "Normal",
+  "sample_time_utc": "2026-12-22T14:08:07Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -28,13 +28,13 @@
     }
   },
   "next_power_up": null,
-  "last_action": "\u26a0\ufe0f 08:00 check: inverter LOST since 00:55 GMT, last SOC 4%. Overnight 02:15\u201305:00 @100%/6 kW result unknown\n\u26a0\ufe0f Mon 21 evening hit 4% EPS ~20:58 (grid after)\n\ud83d\udd0b Last sample SOC 4% house ~184 W solar 0 W; no inverter write. Leftover 15:15\u201316:00 @75% still set\n\u2600\ufe0f Mon 21 solar 1.2 kWh vs 0.83 derated (145%); last-14-day implied \u00d71.01",
-  "updated": "2026-12-22T07:54:01+00:00",
+  "last_action": "14:00 Tue 22 Dec: no top-up. SOC 99% at 14:08 GMT, house ~0.38 kW avg last 30 min (~0.47 kW last 60 min, no heating), PV ~0.45 kW last 30 min, projected ~99% at 16:00 (≥75%), so wrote nothing. Overnight 02:15–05:00 @100% kept. Leftover 15:15–16:00 @75% still set; SOC 99% is above the 75% cap so it will not charge. Inverter back online (Normal; it was Lost at 08:00). No Power Down today: Laura AOL newest Octopus is Mon 21 Dec 13:33 Power Down 16:00–17:00, finished; zeksie Gmail has no Octopus session mail.",
+  "updated": "2026-12-22T14:11:05+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
-    "label": "Tue 22 Dec: overcast, max 7.1\u00b0C, ~6.0 kWh solar (Solcast \u00d70.70)",
-    "source": "Solcast Garage+Home \u00d70.70",
+    "label": "Tue 22 Dec: overcast, max 7.1°C, ~6.0 kWh solar (Solcast ×0.70)",
+    "source": "Solcast Garage+Home ×0.70",
     "day_pv_kwh_derated": 6.02,
     "derate": 0.7
   },
@@ -43,7 +43,7 @@
     "kwh_extra": null,
     "percent_extra": null,
     "kind": "power_up",
-    "window_label": "21 Jul\u20131 Aug 2026 (9 sessions)",
+    "window_label": "21 Jul–1 Aug 2026 (9 sessions)",
     "source": "results_email",
     "at": "2026-08-13T15:33:56+01:00"
   },
@@ -287,6 +287,10 @@
     {
       "t": "2026-12-22T00:55:58+00:00",
       "w": 0
+    },
+    {
+      "t": "2026-12-22T14:08:07+00:00",
+      "w": 129
     }
   ],
   "soc_series": [
@@ -409,6 +413,10 @@
     {
       "t": "2026-12-22T00:55:58+00:00",
       "soc": 4
+    },
+    {
+      "t": "2026-12-22T14:08:07+00:00",
+      "soc": 99
     }
   ],
   "booked_power_up": null,
