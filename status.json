@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:36:44+00:00",
+  "updated_at": "2026-12-22T21:08:03+00:00",
   "timezone": "Europe/London",
   "soc_percent": 67,
   "solar_w": 0,
@@ -27,9 +27,19 @@
       "percent_limit": 75
     }
   },
-  "next_power_up": null,
-  "last_action": "17:30 Tue 22 Dec: no Power Up, no opt-in, no inverter write. Laura AOL got Octopus 'FYI: Book your Christmas Day Happy Hours!' at 17:34 GMT: 8 tokens (up to 4 Happy Hours) for Fri 25 Dec, slots 08:00-09:00 through 15:00-16:00 hourly; nothing booked, waiting for Ian's choice. No Power Down today. zeksie Gmail has no Octopus session mail. SOC 67% at 17:30 GMT, house ~2.6 kW, battery discharging ~2.8 kW. Overnight 02:15-05:00 @100% kept (SOC below cap). Leftover 15:15-16:00 @75% still set (past for today). next_power_up null.",
-  "updated": "2026-12-22T17:36:44+00:00",
+  "next_power_up": {
+    "date": "2026-12-25",
+    "start": "2026-12-25T12:00:00+00:00",
+    "end": "2026-12-25T16:00:00+00:00",
+    "from": "12:00",
+    "to": "16:00",
+    "label": "Happy Hours",
+    "kind": "happy_hour",
+    "opted_in": true,
+    "source": "octopus_christmas_happy_hour_email"
+  },
+  "last_action": "Booked Christmas Day Happy Hours for Fri 25 Dec 12:00-16:00 GMT (4 slots: 12-1, 1-2, 2-3, 3-4pm; 8 tokens; A-5314B4CC). Fri 25 Dec 01:30 run will cap overnight charge and schedule the free window.",
+  "updated": "2026-12-22T21:08:03+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -429,16 +439,39 @@
   ],
   "booked_power_up": null,
   "booked_happy_hour": {
-    "date": "2026-12-13",
-    "from": "13:00",
-    "to": "14:00",
-    "label": "Happy Hour",
-    "kind": "weekend_happy_hour",
+    "date": "2026-12-25",
+    "from": "12:00",
+    "to": "16:00",
+    "label": "Christmas Day Happy Hours",
+    "kind": "christmas_happy_hour",
     "opted_in": true,
     "booked": true,
     "account_id": "A-5314B4CC",
     "timezone": "Europe/London",
-    "note": "Laura opted in for Sun 13 Dec 13:00-14:00 (told by Ian Fri 11 Dec ~23:27 GMT); session id/tokens not seen. Inverter slot to be written by the Sun 13 Dec 01:30 run (not before)."
+    "tokens_spent": 8,
+    "slots": [
+      {
+        "from": "12:00",
+        "to": "13:00",
+        "session_id": "ca05e088-8745-4b95-a4f0-fa4721946be3"
+      },
+      {
+        "from": "13:00",
+        "to": "14:00",
+        "session_id": "14b30671-88f0-45c1-a1dd-c64db0c2e4f3"
+      },
+      {
+        "from": "14:00",
+        "to": "15:00",
+        "session_id": "127e64d2-f564-460f-942e-ed5dda81a02c"
+      },
+      {
+        "from": "15:00",
+        "to": "16:00",
+        "session_id": "36158f7a-5de0-4cf8-9716-16a628732a36"
+      }
+    ],
+    "note": "Booked 4 consecutive Christmas Day Happy Hours (12:00-16:00 GMT, 8 tokens) on Tue 22 Dec 2026 per Ian's request. Fri 25 Dec 01:30 run to cap overnight charge and set 12:00-16:00 @100%/6 kW."
   },
   "booked_power_down": {
     "kind": "power_down",
