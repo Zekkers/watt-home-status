@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T21:08:03+00:00",
+  "updated_at": "2026-12-23T01:38:55+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 67,
+  "soc_percent": 4,
   "solar_w": 0,
-  "house_w": 2622,
-  "battery_w": -2820,
-  "grid_w": 58,
+  "house_w": 175,
+  "battery_w": 0,
+  "grid_w": -250,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-22T17:30:33Z",
+  "sample_time_utc": "2026-12-23T01:36:25Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -19,33 +19,20 @@
     "kwh": 13.0,
     "mins": 165,
     "path": "cold_day_plain_100",
-    "write": "not_changed_already_set",
-    "extra_slot_clear": "failed_inverter_offline",
-    "leftover_slot": {
-      "from": "15:15",
-      "to": "16:00",
-      "percent_limit": 75
-    }
+    "write": "cleared_leftover_afternoon_slot",
+    "extra_slot_clear": "cleared",
+    "soc_at_0130": 4,
+    "house_w_at_0130": 175
   },
-  "next_power_up": {
-    "date": "2026-12-25",
-    "start": "2026-12-25T12:00:00+00:00",
-    "end": "2026-12-25T16:00:00+00:00",
-    "from": "12:00",
-    "to": "16:00",
-    "label": "Happy Hours",
-    "kind": "happy_hour",
-    "opted_in": true,
-    "source": "octopus_christmas_happy_hour_email"
-  },
-  "last_action": "Booked Christmas Day Happy Hours for Fri 25 Dec 12:00-16:00 GMT (4 slots: 12-1, 1-2, 2-3, 3-4pm; 8 tokens; A-5314B4CC). Fri 25 Dec 01:30 run will cap overnight charge and schedule the free window.",
-  "updated": "2026-12-22T21:08:03+00:00",
+  "next_power_up": null,
+  "last_action": "01:30 Wed 23 Dec: no free window today. Cold day max 11.2°C, Solcast ×0.70 ~2.7 kWh, so overnight 02:15-05:00 @100%/6 kW (already set). SOC 4%. Cleared leftover 15:15-16:00 @75%. next_power_up null until Fri 25 Dec; booked Christmas Day Happy Hours 12:00-16:00 kept in booked_happy_hour.",
+  "updated": "2026-12-23T01:38:55+00:00",
   "peak_window": null,
   "weather_tomorrow": {
-    "code": "cloud",
-    "label": "Tue 22 Dec: overcast, max 7.1\u00b0C, ~6.0 kWh solar (Solcast \u00d70.70)",
-    "source": "Solcast Garage+Home \u00d70.70",
-    "day_pv_kwh_derated": 6.02,
+    "code": "rain",
+    "label": "Wed 23 Dec: drizzle, max 11.2°C, ~2.7 kWh solar (Solcast ×0.70)",
+    "source": "Solcast Garage+Home ×0.70",
+    "day_pv_kwh_derated": 2.71,
     "derate": 0.7
   },
   "last_savings": {
@@ -53,7 +40,7 @@
     "kwh_extra": null,
     "percent_extra": null,
     "kind": "power_up",
-    "window_label": "21 Jul\u20131 Aug 2026 (9 sessions)",
+    "window_label": "21 Jul–1 Aug 2026 (9 sessions)",
     "source": "results_email",
     "at": "2026-08-13T15:33:56+01:00"
   },
@@ -305,6 +292,10 @@
     {
       "t": "2026-12-22T17:30:33+00:00",
       "w": -2820
+    },
+    {
+      "t": "2026-12-23T01:36:25+00:00",
+      "w": 0
     }
   ],
   "soc_series": [
@@ -435,6 +426,10 @@
     {
       "t": "2026-12-22T17:30:33+00:00",
       "soc": 67
+    },
+    {
+      "t": "2026-12-23T01:36:25+00:00",
+      "soc": 4
     }
   ],
   "booked_power_up": null,
@@ -492,6 +487,6 @@
     "session_id": "dddaa598-b464-4a2b-8c4b-042b5ecdc804"
   },
   "free_window_in_progress": false,
-  "weather_note": "08:00 Tue 22: inverter and gateway still LOST; last sample 00:55 GMT SOC 4%. Overnight 02:15-05:00 @100%/6 kW was set, but no samples after 00:55 so charge cannot be confirmed. Leftover 15:15-16:00 @75% still present. Mon 21 solar 1.2 vs 0.83 derated (145%); last-14-day implied x1.01. No inverter write.",
+  "weather_note": "Max 11.2°C (Open-Meteo, drizzle) so COLD-DAY rule, plain 100% branch (no free window today; Christmas Day Happy Hours are Fri 25 Dec; sunny-cold exception needs derated PV over ~8 kWh). Solcast Garage+Home 3.87 kWh ×0.70 = 2.71 kWh. Sized cap 100%. Live SOC 4% at 01:36 GMT, house ~175 W, inverter Normal. Overnight already 02:15-05:00 @100%/6 kW, left as is. Cleared leftover 15:15-16:00 @75% (POST written successfully, read back only 02:15-05:00 @100%). No late Octopus Power Up / Happy Hour for today in zeksie Gmail or Laura AOL (newest AOL Octopus Tue 22 Dec 17:33 Christmas Day Happy Hours FYI, already booked for Fri 25 Dec).",
   "inverter_clock_offset_note": null
 }
