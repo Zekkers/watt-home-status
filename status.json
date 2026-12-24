@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T07:56:27+00:00",
+  "updated_at": "2026-12-24T14:18:22+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 84,
-  "solar_w": 0,
-  "house_w": 637,
-  "battery_w": -701,
-  "grid_w": -4,
+  "soc_percent": 13,
+  "solar_w": 75,
+  "house_w": 2809,
+  "battery_w": 5671,
+  "grid_w": -7627,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-24T07:53:19Z",
+  "sample_time_utc": "2026-12-24T14:17:57Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -25,9 +25,16 @@
     "house_w_at_0130": 292
   },
   "next_power_up": null,
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 7%\u219299% by ~04:41 (~14.0 kWh vs 12.4 planned)\n\ud83d\udd0b SOC 84% house ~637 W solar ~0 W; no inverter write\n\u2600\ufe0f Wed 23 solar 2.7 vs 2.71 derated (100%); last-14-day implied \u00d71.00\n\ud83c\udf84 Fri 25 Dec Happy Hours 12:00\u201316:00 still booked",
-  "updated": "2026-12-24T07:56:27+00:00",
-  "peak_window": null,
+  "last_action": "14:00 Thu 24 Dec: top-up written. SOC 12% at 14:12 GMT, house ~2.3 kW avg last 30 min (~2.1 kW last 60 min, heating), PV ~0.1 kW, projected at or near the EPS floor by 16:00. High draw: started 14:14-16:00 cap 75% at 6 kW (POST 201, read back OK; charging ~5.7 kW at 14:18, SOC 13%). Overnight 02:15-05:00 @100% kept. No Power Down today (zeksie Gmail; Laura AOL webmail newest Octopus Wed 23 Dec tariff notice). Christmas Day Happy Hours Fri 25 Dec 12:00-16:00 remain booked.",
+  "updated": "2026-12-24T14:18:22+00:00",
+  "peak_window": {
+    "date": "2026-12-24",
+    "from": "14:14",
+    "to": "16:00",
+    "target_percent": 75,
+    "applied": true,
+    "reason": "house ~2.3 kW heating, SOC 12%, projected near EPS by 16:00, started 14:14-16:00 cap 75%"
+  },
   "weather_tomorrow": {
     "code": "cloud",
     "label": "Thu 24 Dec: overcast, max 12.3\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
@@ -45,10 +52,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-19T03:30:48+00:00",
-      "w": 5676
-    },
     {
       "t": "2026-12-19T04:01:10+00:00",
       "w": 5674
@@ -284,13 +287,13 @@
     {
       "t": "2026-12-24T07:53:19+00:00",
       "w": -701
+    },
+    {
+      "t": "2026-12-24T14:17:57+00:00",
+      "w": 5671
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-21T07:03:03+00:00",
-      "soc": 90
-    },
     {
       "t": "2026-12-21T07:48:36+00:00",
       "soc": 87
@@ -406,6 +409,10 @@
     {
       "t": "2026-12-24T07:53:19+00:00",
       "soc": 84
+    },
+    {
+      "t": "2026-12-24T14:17:57+00:00",
+      "soc": 13
     }
   ],
   "booked_power_up": null,
