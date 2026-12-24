@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T14:18:22+00:00",
+  "updated_at": "2026-12-24T17:30:48+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 13,
-  "solar_w": 75,
-  "house_w": 2809,
-  "battery_w": 5671,
-  "grid_w": -7627,
+  "soc_percent": 68,
+  "solar_w": 0,
+  "house_w": 375,
+  "battery_w": -462,
+  "grid_w": 9,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-24T14:17:57Z",
+  "sample_time_utc": "2026-12-24T17:30:17Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -25,16 +25,9 @@
     "house_w_at_0130": 292
   },
   "next_power_up": null,
-  "last_action": "14:00 Thu 24 Dec: top-up written. SOC 12% at 14:12 GMT, house ~2.3 kW avg last 30 min (~2.1 kW last 60 min, heating), PV ~0.1 kW, projected at or near the EPS floor by 16:00. High draw: started 14:14-16:00 cap 75% at 6 kW (POST 201, read back OK; charging ~5.7 kW at 14:18, SOC 13%). Overnight 02:15-05:00 @100% kept. No Power Down today (zeksie Gmail; Laura AOL webmail newest Octopus Wed 23 Dec tariff notice). Christmas Day Happy Hours Fri 25 Dec 12:00-16:00 remain booked.",
-  "updated": "2026-12-24T14:18:22+00:00",
-  "peak_window": {
-    "date": "2026-12-24",
-    "from": "14:14",
-    "to": "16:00",
-    "target_percent": 75,
-    "applied": true,
-    "reason": "house ~2.3 kW heating, SOC 12%, projected near EPS by 16:00, started 14:14-16:00 cap 75%"
-  },
+  "last_action": "17:30 Thu 24 Dec: no Power Up, no opt-in, no inverter write. zeksie Gmail and Laura AOL (read-only) have no new Octopus Power Up / Happy Hour / Power Down mail today; newest Octopus is the Wed 23 Dec tariff-prices notice. No Power Down today. SOC 68% at 17:30 GMT, house ~0.4 kW. Overnight 02:15-05:00 @100% kept (SOC below cap); midnight run owns sizing for the Christmas Day free window. Leftover 14:14-16:00 @75% still set (past for today). next_power_up null. Christmas Day Happy Hours Fri 25 Dec 12:00-16:00 remain booked.",
+  "updated": "2026-12-24T17:30:48+00:00",
+  "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
     "label": "Thu 24 Dec: overcast, max 12.3\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
@@ -52,10 +45,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-19T04:01:10+00:00",
-      "w": 5674
-    },
     {
       "t": "2026-12-19T04:31:32+00:00",
       "w": 5673
@@ -291,13 +280,13 @@
     {
       "t": "2026-12-24T14:17:57+00:00",
       "w": 5671
+    },
+    {
+      "t": "2026-12-24T17:30:17+00:00",
+      "w": -462
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-21T07:48:36+00:00",
-      "soc": 87
-    },
     {
       "t": "2026-12-21T14:08:10+00:00",
       "soc": 58
@@ -413,6 +402,10 @@
     {
       "t": "2026-12-24T14:17:57+00:00",
       "soc": 13
+    },
+    {
+      "t": "2026-12-24T17:30:17+00:00",
+      "soc": 68
     }
   ],
   "booked_power_up": null,
