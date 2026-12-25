@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T01:29:47+00:00",
+  "updated_at": "2026-12-25T07:53:30+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 22,
+  "soc_percent": 43,
   "solar_w": 0,
-  "house_w": 297,
-  "battery_w": -368,
-  "grid_w": 7,
+  "house_w": 352,
+  "battery_w": -417,
+  "grid_w": 13,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-25T01:26:00Z",
+  "sample_time_utc": "2026-12-25T07:50:38Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -27,7 +27,14 @@
       "kw": 6
     },
     "extra_slot_clear": "cleared leftover 14:14-16:00 @75%",
-    "note": "Warm day max 12.9C with booked 12:00-16:00 Christmas Happy Hours. Warm free-noon default cap is 30%, but yesterday 05:00-12:00 house use was ~7.2 kWh and SOC fell 99% to 54%, so 30% would breach the 10% floor before noon. Sized overnight cap 55% so a similar morning drain lands near the 10% floor at 12:00, leaving room for the 4-hour free window. Strict ceiling."
+    "note": "Warm day max 12.9C with booked 12:00-16:00 Christmas Happy Hours. Warm free-noon default cap is 30%, but yesterday 05:00-12:00 house use was ~7.2 kWh and SOC fell 99% to 54%, so 30% would breach the 10% floor before noon. Sized overnight cap 55% so a similar morning drain lands near the 10% floor at 12:00, leaving room for the 4-hour free window. Strict ceiling.",
+    "actual_soc_0200": 21,
+    "actual_soc_start": 17,
+    "actual_soc_end": 55,
+    "actual_kwh": 6.0,
+    "hold_at_cap": true,
+    "hold_from": "04:02",
+    "hold_to": "05:00"
   },
   "next_power_up": {
     "date": "2026-12-25",
@@ -63,8 +70,8 @@
       }
     ]
   },
-  "last_action": "01:30 Fri 25 Dec: Christmas Day Happy Hours 12:00-16:00 today. Warm day max 12.9\u00b0C, Solcast \u00d70.70 ~1.4 kWh. SOC 22%. Overnight 03:00-05:00 @55%/6 kW (cap sized to keep the 10% floor before noon and leave room for the 4-hour free window; not 30% and not 100%). Wrote 12:00-16:00 @100%/6 kW. Cleared leftover 14:14-16:00 @75%. next_power_up promoted for today. No late opt-in.",
-  "updated": "2026-12-25T01:29:47+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 03:00\u201305:00 @55%/6 kW went 17%\u219255% by ~04:02 (~6.0 kWh), then held at the 55% cap until 05:00\n\ud83d\udd0b SOC 43% house ~352 W solar ~0 W; no inverter write. Christmas Happy Hours 12:00\u201316:00 booked\n\u2600\ufe0f Thu 24 solar 0.7 vs 0.92 derated (76%); last-14-day implied \u00d70.81",
+  "updated": "2026-12-25T07:53:30+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -326,6 +333,10 @@
     {
       "t": "2026-12-25T01:26:00+00:00",
       "w": -368
+    },
+    {
+      "t": "2026-12-25T07:50:38+00:00",
+      "w": -417
     }
   ],
   "soc_series": [
@@ -452,6 +463,10 @@
     {
       "t": "2026-12-25T01:26:00+00:00",
       "soc": 22
+    },
+    {
+      "t": "2026-12-25T07:50:38+00:00",
+      "soc": 43
     }
   ],
   "booked_power_up": null,
