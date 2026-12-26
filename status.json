@@ -1,52 +1,36 @@
 {
-  "updated_at": "2026-12-25T17:30:41+00:00",
+  "updated_at": "2026-12-26T01:36:09+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 70,
+  "soc_percent": 24,
   "solar_w": 0,
-  "house_w": 6281,
-  "battery_w": -6240,
-  "grid_w": -399,
+  "house_w": 279,
+  "battery_w": -379,
+  "grid_w": -8,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-25T17:27:35Z",
+  "sample_time_utc": "2026-12-26T01:33:27Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
-    "from": "03:00",
+    "from": "02:45",
     "to": "05:00",
-    "percent_limit": 55,
+    "percent_limit": 100,
     "kw": 6,
-    "cleared": true,
-    "path": "warm_day_free_window_floor",
-    "soc_at_0130": 22,
-    "house_w_at_0130": 297,
-    "free_window": "12:00-16:00",
-    "free_slot": {
-      "from": "12:00",
-      "to": "16:00",
-      "percent_limit": 100,
-      "kw": 6
-    },
-    "extra_slot_clear": "cleared leftover 14:14-16:00 @75%",
-    "note": "Warm day max 12.9C with booked 12:00-16:00 Christmas Happy Hours. Warm free-noon default cap is 30%, but yesterday 05:00-12:00 house use was ~7.2 kWh and SOC fell 99% to 54%, so 30% would breach the 10% floor before noon. Sized overnight cap 55% so a similar morning drain lands near the 10% floor at 12:00, leaving room for the 4-hour free window. Strict ceiling.",
-    "actual_soc_0200": 21,
-    "actual_soc_start": 17,
-    "actual_soc_end": 55,
-    "actual_kwh": 6.0,
-    "hold_at_cap": true,
-    "hold_from": "04:02",
-    "hold_to": "05:00",
-    "cleared_at": "2026-12-25T17:30:41+00:00",
-    "cleared_reason": "17:30 Fri 25 Dec: live SOC 70% already at or above the 55% overnight cap, so 03:00-05:00 @55% was cleared (00:00-00:00) to avoid holding the pack at cap. Midnight owns final overnight sizing."
+    "cleared": false,
+    "path": "warm_day_cloudy_100",
+    "soc_at_0130": 24,
+    "house_w_at_0130": 295,
+    "extra_slot_clear": "cleared spent 12:00-16:00 @100% Christmas Day slot",
+    "note": "Warm day max 12.6C, no free window today. Solcast Garage+Home 1.25 kWh x0.70 = 0.87 kWh, cloudy/rain, so overnight cap 100%. SOC 24% at 01:33 GMT. Sized start 02:45 so 02:45-05:00 at ~5.15 kW reaches 100% by 05:00. Cleared spent 12:00-16:00 @100%."
   },
   "next_power_up": null,
-  "last_action": "17:30 Fri 25 Dec: no Power Up, no opt-in. zeksie Gmail and Laura AOL (read-only) have no new Octopus Power Up / Happy Hour / Power Down mail today; newest Octopus today is the 13:48 payment notice. Christmas Day Happy Hours 12:00-16:00 ended, next_power_up null. SOC 70% at 17:27 GMT, house ~6.3 kW. Cleared overnight 03:00-05:00 @55% because SOC is already above that cap; midnight owns sizing. Spent 12:00-16:00 @100% slot left for the 01:30 run.",
-  "updated": "2026-12-25T17:30:41+00:00",
+  "last_action": "01:30 Sat 26 Dec: no free window today. Warm day max 12.6\u00b0C, Solcast \u00d70.70 ~0.9 kWh. SOC 24%. Wrote overnight 02:45-05:00 @100%/6 kW. Cleared spent 12:00-16:00 @100%. next_power_up null. No late opt-in.",
+  "updated": "2026-12-26T01:36:09+00:00",
   "peak_window": null,
   "weather_tomorrow": {
-    "code": "cloud",
-    "label": "Fri 25 Dec: overcast, max 12.9\u00b0C, ~1.4 kWh solar (Solcast \u00d70.70)",
+    "code": "rain",
+    "label": "Sat 26 Dec: overcast with rain later, max 12.6\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
     "source": "Solcast Garage+Home \u00d70.70",
-    "day_pv_kwh_derated": 1.43,
+    "day_pv_kwh_derated": 0.87,
     "derate": 0.7
   },
   "last_savings": {
@@ -298,6 +282,10 @@
     {
       "t": "2026-12-25T17:27:35+00:00",
       "w": -6240
+    },
+    {
+      "t": "2026-12-26T01:33:27+00:00",
+      "w": -379
     }
   ],
   "soc_series": [
@@ -420,6 +408,10 @@
     {
       "t": "2026-12-25T17:27:35+00:00",
       "soc": 70
+    },
+    {
+      "t": "2026-12-26T01:33:27+00:00",
+      "soc": 24
     }
   ],
   "booked_power_up": null,
@@ -477,6 +469,6 @@
     "session_id": "dddaa598-b464-4a2b-8c4b-042b5ecdc804"
   },
   "free_window_in_progress": false,
-  "weather_note": "Max 12.9\u00b0C (Open-Meteo, overcast, weather code 3) so WARM day (threshold 12\u00b0C). Free-window day: booked Christmas Day Happy Hours 12:00-16:00, promoted to next_power_up. Solcast Garage+Home 2.04 kWh \u00d70.70 = 1.43 kWh. Warm free-noon rule would cap overnight at 30%, but the 10% floor before 12:00 would be missed: Thu 24 Dec consumption 05:00-12:00 was ~7.2 kWh and SOC fell 99%\u219254%. Sized cap 55% (strict ceiling) on cold-day free-window floor logic: 55% minus ~45 points morning drain lands near 10% at 12:00; 4 free hours (~5.7 kWh each) can then fill the pack. Live SOC 22% , house ~297 W. Wrote CH2414G328 03:00-05:00 @55%/6 kW and 12:00-16:00 @100%/6 kW; cleared leftover 14:14-16:00 @75%. Read back OK. No late Octopus Power Up / Happy Hour / Power Down mail on zeksie Gmail or Laura AOL (newest Octopus Wed 23 Dec tariff notice).",
+  "weather_note": "Max 12.6\u00b0C (Open-Meteo, overcast, rain later, daily weather code 61) so WARM day (threshold 12\u00b0C). No free window today: Christmas Day Happy Hours 12:00-16:00 ended yesterday; booked_happy_hour left as the 25 Dec record. next_power_up null. Solcast Garage+Home 1.25 kWh \u00d70.70 = 0.87 kWh. Cloudy, no free window, so sized cap 100%. Live SOC 24%, house ~279 W. Start sized from energy needed: (100-24)% \u00d7 13.5 kWh \u2248 10.3 kWh plus quiet house drain before the slot, \u00f7 5.15 kW plus taper, gives start 02:45. Wrote CH2414G328 02:45-05:00 @100%/6 kW and cleared spent 12:00-16:00 @100%. Read back OK. No late Octopus Power Up / Happy Hour / Power Down mail on zeksie Gmail or Laura AOL (newest Octopus Fri 25 Dec 13:48 payment notice).",
   "inverter_clock_offset_note": null
 }
