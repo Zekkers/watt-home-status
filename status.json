@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T07:53:40+00:00",
+  "updated_at": "2026-12-26T14:12:39+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 84,
-  "solar_w": 0,
-  "house_w": 207,
-  "battery_w": -310,
-  "grid_w": 16,
+  "soc_percent": 61,
+  "solar_w": 128,
+  "house_w": 560,
+  "battery_w": -534,
+  "grid_w": 5,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-26T07:47:58Z",
+  "sample_time_utc": "2026-12-26T14:07:32Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -29,9 +29,16 @@
     "soc_now": 84
   },
   "next_power_up": null,
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:45\u201305:00 @100%/6 kW went 17%\u219299% by 05:00 (~12.5 kWh), no hold-at-cap\n\ud83d\udd0b SOC 84% house ~207 W solar ~0 W; no inverter write. No free window today\n\u2600\ufe0f Fri 25 solar 1.6 vs 1.43 derated (112%); last-14-day implied \u00d70.82",
-  "updated": "2026-12-26T07:53:40+00:00",
-  "peak_window": null,
+  "last_action": "14:00 Sat 26 Dec: top-up written. SOC 61% at 14:07 GMT, house ~0.41 kW avg last 30 min (~0.58 kW last 60 min, no sustained heating), PV ~0.2 kW, projected ~56% at 16:00. Low draw, so late start: wrote 15:20-16:00 @75%/6 kW (POST 201, read back OK). Overnight 02:45-05:00 @100% kept. No Power Down today (zeksie Gmail; Laura AOL webmail newest Octopus Fri 25 Dec 13:48 payment notice).",
+  "updated": "2026-12-26T14:12:39+00:00",
+  "peak_window": {
+    "date": "2026-12-26",
+    "from": "15:20",
+    "to": "16:00",
+    "target_percent": 75,
+    "applied": true,
+    "reason": "SOC 61% at 14:07, house ~0.41 kW avg last 30 min (~0.58 kW last 60 min, no sustained heating), PV ~0.2 kW, projected ~56% at 16:00; low draw so late start 15:20-16:00 cap 75%"
+  },
   "weather_tomorrow": {
     "code": "rain",
     "label": "Sat 26 Dec: overcast with rain later, max 12.6\u00b0C, ~0.9 kWh solar (Solcast \u00d70.70)",
@@ -49,18 +56,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-19T07:43:51+00:00",
-      "w": -690
-    },
-    {
-      "t": "2026-12-19T14:08:29+00:00",
-      "w": -1017
-    },
-    {
-      "t": "2026-12-19T17:30:56+00:00",
-      "w": -1057
-    },
     {
       "t": "2026-12-20T01:31:43+00:00",
       "w": 0
@@ -296,21 +291,13 @@
     {
       "t": "2026-12-26T07:47:58+00:00",
       "w": -310
+    },
+    {
+      "t": "2026-12-26T14:07:32+00:00",
+      "w": -534
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-22T17:30:33+00:00",
-      "soc": 67
-    },
-    {
-      "t": "2026-12-23T01:36:25+00:00",
-      "soc": 4
-    },
-    {
-      "t": "2026-12-23T02:01:43+00:00",
-      "soc": 5
-    },
     {
       "t": "2026-12-23T02:16:54+00:00",
       "soc": 5
@@ -426,6 +413,10 @@
     {
       "t": "2026-12-26T07:47:58+00:00",
       "soc": 84
+    },
+    {
+      "t": "2026-12-26T14:07:32+00:00",
+      "soc": 61
     }
   ],
   "booked_power_up": null,
