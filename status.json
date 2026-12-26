@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T01:36:09+00:00",
+  "updated_at": "2026-12-26T07:53:40+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 24,
+  "soc_percent": 84,
   "solar_w": 0,
-  "house_w": 279,
-  "battery_w": -379,
-  "grid_w": -8,
+  "house_w": 207,
+  "battery_w": -310,
+  "grid_w": 16,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-26T01:33:27Z",
+  "sample_time_utc": "2026-12-26T07:47:58Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -20,11 +20,17 @@
     "soc_at_0130": 24,
     "house_w_at_0130": 295,
     "extra_slot_clear": "cleared spent 12:00-16:00 @100% Christmas Day slot",
-    "note": "Warm day max 12.6C, no free window today. Solcast Garage+Home 1.25 kWh x0.70 = 0.87 kWh, cloudy/rain, so overnight cap 100%. SOC 24% at 01:33 GMT. Sized start 02:45 so 02:45-05:00 at ~5.15 kW reaches 100% by 05:00. Cleared spent 12:00-16:00 @100%."
+    "note": "Warm day max 12.6C, no free window today. Solcast Garage+Home 1.25 kWh x0.70 = 0.87 kWh, cloudy/rain, so overnight cap 100%. SOC 24% at 01:33 GMT. Sized start 02:45 so 02:45-05:00 at ~5.15 kW reaches 100% by 05:00. Cleared spent 12:00-16:00 @100%.",
+    "actual_soc_0200": 23,
+    "actual_soc_start": 17,
+    "actual_soc_end": 99,
+    "actual_kwh": 12.5,
+    "hold_at_cap": false,
+    "soc_now": 84
   },
   "next_power_up": null,
-  "last_action": "01:30 Sat 26 Dec: no free window today. Warm day max 12.6\u00b0C, Solcast \u00d70.70 ~0.9 kWh. SOC 24%. Wrote overnight 02:45-05:00 @100%/6 kW. Cleared spent 12:00-16:00 @100%. next_power_up null. No late opt-in.",
-  "updated": "2026-12-26T01:36:09+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:45\u201305:00 @100%/6 kW went 17%\u219299% by 05:00 (~12.5 kWh), no hold-at-cap\n\ud83d\udd0b SOC 84% house ~207 W solar ~0 W; no inverter write. No free window today\n\u2600\ufe0f Fri 25 solar 1.6 vs 1.43 derated (112%); last-14-day implied \u00d70.82",
+  "updated": "2026-12-26T07:53:40+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
@@ -286,6 +292,10 @@
     {
       "t": "2026-12-26T01:33:27+00:00",
       "w": -379
+    },
+    {
+      "t": "2026-12-26T07:47:58+00:00",
+      "w": -310
     }
   ],
   "soc_series": [
@@ -412,6 +422,10 @@
     {
       "t": "2026-12-26T01:33:27+00:00",
       "soc": 24
+    },
+    {
+      "t": "2026-12-26T07:47:58+00:00",
+      "soc": 84
     }
   ],
   "booked_power_up": null,
