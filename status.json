@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T14:12:39+00:00",
+  "updated_at": "2026-12-26T17:26:49+00:00",
   "timezone": "Europe/London",
   "soc_percent": 61,
-  "solar_w": 128,
-  "house_w": 560,
-  "battery_w": -534,
-  "grid_w": 5,
+  "solar_w": 0,
+  "house_w": 1876,
+  "battery_w": -3055,
+  "grid_w": -354,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-26T14:07:32Z",
+  "sample_time_utc": "2026-12-26T17:24:56Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -26,11 +26,11 @@
     "actual_soc_end": 99,
     "actual_kwh": 12.5,
     "hold_at_cap": false,
-    "soc_now": 84
+    "soc_now": 61
   },
   "next_power_up": null,
-  "last_action": "14:00 Sat 26 Dec: top-up written. SOC 61% at 14:07 GMT, house ~0.41 kW avg last 30 min (~0.58 kW last 60 min, no sustained heating), PV ~0.2 kW, projected ~56% at 16:00. Low draw, so late start: wrote 15:20-16:00 @75%/6 kW (POST 201, read back OK). Overnight 02:45-05:00 @100% kept. No Power Down today (zeksie Gmail; Laura AOL webmail newest Octopus Fri 25 Dec 13:48 payment notice).",
-  "updated": "2026-12-26T14:12:39+00:00",
+  "last_action": "17:30 Sat 26 Dec: no Power Up, no opt-in. zeksie Gmail and Laura AOL (read-only) have no new Octopus Power Up / Happy Hour / Power Down mail today; newest Octopus is Fri 25 Dec 13:48 payment notice. next_power_up null. SOC 61% at 17:24 GMT, house ~1.9 kW. Overnight 02:45\u201305:00 @100% kept (SOC 61% below cap 100%); midnight owns final sizing. Spent 15:20\u201316:00 @75% slot left for the 01:30 run. No inverter write.",
+  "updated": "2026-12-26T17:26:49+00:00",
   "peak_window": {
     "date": "2026-12-26",
     "from": "15:20",
@@ -56,10 +56,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-20T01:31:43+00:00",
-      "w": 0
-    },
     {
       "t": "2026-12-20T02:02:05+00:00",
       "w": 0
@@ -295,13 +291,13 @@
     {
       "t": "2026-12-26T14:07:32+00:00",
       "w": -534
+    },
+    {
+      "t": "2026-12-26T17:24:56+00:00",
+      "w": -3055
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-23T02:16:54+00:00",
-      "soc": 5
-    },
     {
       "t": "2026-12-23T03:02:27+00:00",
       "soc": 32
@@ -416,6 +412,10 @@
     },
     {
       "t": "2026-12-26T14:07:32+00:00",
+      "soc": 61
+    },
+    {
+      "t": "2026-12-26T17:24:56+00:00",
       "soc": 61
     }
   ],
