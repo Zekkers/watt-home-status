@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T01:34:44+00:00",
+  "updated_at": "2026-12-28T07:53:09+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 4,
+  "soc_percent": 88,
   "solar_w": 0,
-  "house_w": 237,
-  "battery_w": 0,
-  "grid_w": -294,
+  "house_w": 224,
+  "battery_w": -315,
+  "grid_w": 4,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-28T01:33:10Z",
+  "sample_time_utc": "2026-12-28T07:47:41Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -20,11 +20,17 @@
     "soc_at_0130": 4,
     "house_w_at_0130": 237,
     "extra_slot_clear": "cleared spent 14:07-16:00 @75% afternoon top-up",
-    "note": "Cold day max 10.7C, no free window today. Solcast Garage+Home 4.41 kWh x0.70 = 3.09 kWh, under the ~8 kWh sunny-cold threshold, so overnight cap 100%. SOC 4% at 01:33 GMT. Sized start 02:15 so 02:15-05:00 at ~5.15 kW reaches 100% by 05:00. Cleared spent 14:07-16:00 @75%."
+    "note": "Cold day max 10.7C, no free window today. Solcast Garage+Home 4.41 kWh x0.70 = 3.09 kWh, under the ~8 kWh sunny-cold threshold, so overnight cap 100%. SOC 4% at 01:33 GMT. Sized start 02:15 so 02:15-05:00 at ~5.15 kW reaches 100% by 05:00. Cleared spent 14:07-16:00 @75%.",
+    "actual_soc_0200": 4,
+    "actual_soc_start": 4,
+    "actual_soc_end": 99,
+    "actual_kwh": 14.8,
+    "hold_at_cap": false,
+    "soc_now": 88
   },
   "next_power_up": null,
-  "last_action": "01:30 Mon 28 Dec: no free window today. Cold day max 10.7\u00b0C, Solcast \u00d70.70 ~3.1 kWh. SOC 4%. Wrote overnight 02:15-05:00 @100%/6 kW. Cleared spent 14:07-16:00 @75%. next_power_up null. No late opt-in.",
-  "updated": "2026-12-28T01:34:44+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 4%\u219299% by 04:50 (~14.8 kWh), no hold-at-cap. Sat at 4% EPS from 22:15 Sun until the slot\n\ud83d\udd0b SOC 88% house ~224 W solar ~0 W; no inverter write. No free window today\n\u2600\ufe0f Sun 27 solar 4.8 vs 2.55 derated (188%); last-14-day implied \u00d70.85",
+  "updated": "2026-12-28T07:53:09+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "cloud",
@@ -286,6 +292,10 @@
     {
       "t": "2026-12-28T01:33:10+00:00",
       "w": 0
+    },
+    {
+      "t": "2026-12-28T07:47:41+00:00",
+      "w": -315
     }
   ],
   "soc_series": [
@@ -412,6 +422,10 @@
     {
       "t": "2026-12-28T01:33:10+00:00",
       "soc": 4
+    },
+    {
+      "t": "2026-12-28T07:47:41+00:00",
+      "soc": 88
     }
   ],
   "booked_power_up": null,
