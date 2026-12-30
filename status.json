@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T01:32:33+00:00",
+  "updated_at": "2026-12-30T07:52:54+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 4,
+  "soc_percent": 86,
   "solar_w": 0,
-  "house_w": 318,
-  "battery_w": 0,
-  "grid_w": -367,
+  "house_w": 651,
+  "battery_w": -753,
+  "grid_w": -10,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-30T01:27:49Z",
+  "sample_time_utc": "2026-12-30T07:47:24Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -20,11 +20,17 @@
     "soc_at_0130": 4,
     "house_w_at_0130": 318,
     "extra_slot_clear": "none; only overnight slot present",
-    "note": "Cold day max 9.8C, no free window today. Solcast Garage+Home 2.94 kWh x0.70 = 2.06 kWh, under the ~8 kWh sunny-cold threshold, so overnight cap 100%. SOC 4% at 01:30 GMT. Sized start 02:15 so 02:15-05:00 at ~5.15 kW reaches 100% by 05:00. Slot already 02:15-05:00 @100%/6 kW; no inverter write needed."
+    "note": "Cold day max 9.8C, no free window today. Solcast Garage+Home 2.94 kWh x0.70 = 2.06 kWh, under the ~8 kWh sunny-cold threshold, so overnight cap 100%. SOC 4% at 01:30 GMT. Sized start 02:15 so 02:15-05:00 at ~5.15 kW reaches 100% by 05:00. Slot already 02:15-05:00 @100%/6 kW; no inverter write needed.",
+    "actual_soc_0200": 4,
+    "actual_soc_start": 4,
+    "actual_soc_end": 99,
+    "actual_kwh": 15.1,
+    "hold_at_cap": false,
+    "soc_now": 86
   },
   "next_power_up": null,
-  "last_action": "01:30 Wed 30 Dec: no free window today. Cold day max 9.8\u00b0C, Solcast \u00d70.70 ~2.1 kWh. SOC 4%. Overnight already 02:15-05:00 @100%/6 kW; kept, no inverter write. next_power_up null. No late opt-in.",
-  "updated": "2026-12-30T01:32:33+00:00",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 4%\u219299% by 05:00 (~15.1 kWh), no hold-at-cap. Sat at 4% EPS from 20:44 Tue until the slot\n\ud83d\udd0b SOC 86% house ~651 W solar ~0 W; no inverter write. No free window today\n\u2600\ufe0f Tue 29 solar 3.8 vs 3.57 derated (106%); last-14-day implied \u00d70.83",
+  "updated": "2026-12-30T07:52:54+00:00",
   "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
@@ -286,6 +292,10 @@
     {
       "t": "2026-12-30T01:27:49+00:00",
       "w": 0
+    },
+    {
+      "t": "2026-12-30T07:47:24+00:00",
+      "w": -753
     }
   ],
   "soc_series": [
@@ -412,6 +422,10 @@
     {
       "t": "2026-12-30T01:27:49+00:00",
       "soc": 4
+    },
+    {
+      "t": "2026-12-30T07:47:24+00:00",
+      "soc": 86
     }
   ],
   "booked_power_up": null,
