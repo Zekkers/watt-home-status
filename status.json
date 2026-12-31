@@ -29,7 +29,7 @@
     "soc_now": 81
   },
   "next_power_up": null,
-  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 4%\u219299% by 05:00 (~15.1 kWh), no hold-at-cap. Sat at 4% EPS from 20:44 Tue until the slot\n\ud83d\udd0b SOC 81% house ~698 W solar ~0 W; no inverter write. No free window today\n\u2600\ufe0f Tue 29 solar 3.8 vs 3.57 derated (106%); last-14-day implied \u00d70.83",
+  "last_action": "\u2705 08:00 check ON PLAN: overnight 02:15\u201305:00 @100%/6 kW went 5%\u219299% by 04:57 (~15.1 kWh), no hold-at-cap. Sat at 4% EPS from 20:11 Wed until the slot\n\ud83d\udd0b SOC 81% house ~698 W solar ~0 W; no inverter write. No free window today\n\u2600\ufe0f Wed 30 solar 2.0 vs 2.06 derated (97%); last-14-day implied \u00d70.81",
   "updated": "2026-12-31T07:54:20+00:00",
   "peak_window": null,
   "weather_tomorrow": {
