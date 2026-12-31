@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T14:16:08+00:00",
+  "updated_at": "2026-12-31T17:33:14+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 46,
-  "solar_w": 90,
-  "house_w": 747,
-  "battery_w": -775,
-  "grid_w": 15,
+  "soc_percent": 43,
+  "solar_w": 0,
+  "house_w": 4602,
+  "battery_w": -6167,
+  "grid_w": 150,
   "inverter_status": "Normal",
-  "sample_time_utc": "2026-12-31T14:14:24Z",
+  "sample_time_utc": "2026-12-31T17:31:46Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -26,19 +26,12 @@
     "actual_soc_end": 99,
     "actual_kwh": 15.1,
     "hold_at_cap": false,
-    "soc_now": 81
+    "soc_now": 43
   },
   "next_power_up": null,
-  "last_action": "14:00 Thu 31 Dec: top-up written. SOC 46% at 14:14 GMT, house ~1.01 kW avg last 30 min (~0.97 kW last 60 min, one 1.78 kW spike at 14:09, not sustained heating), PV ~0.04 kW, projected ~33% at 16:00. Low draw, so late start: wrote 14:30-16:00 @75%/6 kW (POST 201, read back OK). Overnight 02:15-05:00 @100% kept. No Power Down today in zeksie Gmail (newest Octopus Fri 25 Dec 13:48 payment notice). Laura AOL webmail not checked on this run.",
-  "updated": "2026-12-31T14:16:08+00:00",
-  "peak_window": {
-    "date": "2026-12-31",
-    "from": "14:30",
-    "to": "16:00",
-    "target_percent": 75,
-    "applied": true,
-    "reason": "SOC 46% at 14:14, house ~1.01 kW avg last 30 min (~0.97 kW last 60 min, no sustained heating), PV ~0.04 kW, projected ~33% at 16:00; low draw so late start 14:30-16:00 cap 75%"
-  },
+  "last_action": "17:30 Thu 31 Dec: no Power Up, no opt-in. zeksie Gmail and Laura AOL (read-only) have no new Octopus Power Up / Happy Hour / Power Down mail today; newest Octopus is Fri 25 Dec 13:48 payment notice. next_power_up null. SOC 43% at 17:31 GMT, house ~4.6 kW. Overnight 02:15-05:00 @100% kept (SOC 43% below cap 100%); midnight owns final sizing. Leftover 14:30-16:00 @75% still set (past for today). No inverter write.",
+  "updated": "2026-12-31T17:33:14+00:00",
+  "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
     "label": "Thu 31 Dec: drizzle, max 5.6\u00b0C, ~2.5 kWh solar (Solcast \u00d70.70)",
@@ -56,10 +49,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-21T06:02:19+00:00",
-      "w": -727
-    },
     {
       "t": "2026-12-21T07:03:03+00:00",
       "w": -732
@@ -295,13 +284,13 @@
     {
       "t": "2026-12-31T14:14:24+00:00",
       "w": -775
+    },
+    {
+      "t": "2026-12-31T17:31:46+00:00",
+      "w": -6167
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-24T07:53:19+00:00",
-      "soc": 84
-    },
     {
       "t": "2026-12-24T14:17:57+00:00",
       "soc": 13
@@ -417,6 +406,10 @@
     {
       "t": "2026-12-31T14:14:24+00:00",
       "soc": 46
+    },
+    {
+      "t": "2026-12-31T17:31:46+00:00",
+      "soc": 43
     }
   ],
   "booked_power_up": null,
