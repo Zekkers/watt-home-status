@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T14:20:14+00:00",
+  "updated_at": "2027-01-01T17:37:56+00:00",
   "timezone": "Europe/London",
-  "soc_percent": 6,
-  "solar_w": 101,
-  "house_w": 1838,
-  "battery_w": 5684,
-  "grid_w": -7761,
+  "soc_percent": 37,
+  "solar_w": 0,
+  "house_w": 4739,
+  "battery_w": -4933,
+  "grid_w": -13,
   "inverter_status": "Normal",
-  "sample_time_utc": "2027-01-01T14:16:47Z",
+  "sample_time_utc": "2027-01-01T17:34:10Z",
   "inverter": "CH2414G328",
   "target_1600_percent": 75,
   "overnight": {
@@ -21,7 +21,7 @@
     "house_w_at_0130": 237,
     "extra_slot_clear": "cleared leftover 14:30-16:00 @75%; overnight 02:15-05:00 @100%/6 kW kept",
     "note": "Cold day max 3.1C, no free window today. Solcast Garage+Home 0.77 kWh x0.70 = 0.54 kWh, under the ~8 kWh sunny-cold threshold, so overnight cap 100%. SOC 4% at 01:27 GMT. Sized start 02:15 so 02:15-05:00 at ~5.15 kW reaches 100% by 05:00. Overnight slot already 02:15-05:00 @100%/6 kW; cleared leftover 14:30-16:00 @75% (POST 201, read back OK).",
-    "soc_now": 84,
+    "soc_now": 37,
     "actual_soc_0200": 5,
     "actual_soc_start": 5,
     "actual_soc_end": 99,
@@ -29,16 +29,9 @@
     "hold_at_cap": false
   },
   "next_power_up": null,
-  "last_action": "\u26a1 14:00 peak top-up: high draw, started now. SOC 4% at 14:06 GMT, already at the EPS floor; house ~1.7 kW avg last 30 min (~2.0 kW last 60 min, sustained heating), PV ~0.1 kW, projected ~4% at 16:00. Wrote CH2414G328 14:11\u201316:00 @75%/6 kW (POST 201, read back OK); charging ~5.7 kW at 14:16 GMT, SOC 6%. Overnight 02:15\u201305:00 @100% kept. No Power Down today (zeksie Gmail newest Octopus Fri 25 Dec 13:48 payment notice; Laura AOL read-only IMAP same). No Power Up / Happy Hour in progress.",
-  "updated": "2027-01-01T14:20:14+00:00",
-  "peak_window": {
-    "date": "2027-01-01",
-    "from": "14:11",
-    "to": "16:00",
-    "target_percent": 75,
-    "applied": true,
-    "reason": "High draw: SOC 4% at EPS, house ~1.7 kW last 30 min, projected ~4% at 16:00; started 14:11\u201316:00 cap 75%"
-  },
+  "last_action": "17:30 Fri 1 Jan: no Power Up, no opt-in. zeksie Gmail and Laura AOL (read-only IMAP) have no new Octopus Power Up / Happy Hour / Power Down mail today; newest Octopus is Fri 25 Dec 13:48 payment notice. next_power_up null. SOC 37% at 17:34 GMT, house ~4.7 kW. Overnight 02:15-05:00 @100% kept (SOC 37% below cap 100%); midnight owns final sizing. Leftover 14:11-16:00 @75% still set (past for today). No inverter write.",
+  "updated": "2027-01-01T17:37:56+00:00",
+  "peak_window": null,
   "weather_tomorrow": {
     "code": "rain",
     "label": "Fri 1 Jan: drizzle, max 3.1\u00b0C, ~0.5 kWh solar (Solcast \u00d70.70)",
@@ -56,10 +49,6 @@
     "at": "2026-08-13T15:33:56+01:00"
   },
   "battery_w_series": [
-    {
-      "t": "2026-12-21T17:35:40+00:00",
-      "w": -1518
-    },
     {
       "t": "2026-12-22T00:55:58+00:00",
       "w": 0
@@ -295,13 +284,13 @@
     {
       "t": "2027-01-01T14:16:47+00:00",
       "w": 5684
+    },
+    {
+      "t": "2027-01-01T17:34:10+00:00",
+      "w": -4933
     }
   ],
   "soc_series": [
-    {
-      "t": "2026-12-25T07:50:38+00:00",
-      "soc": 43
-    },
     {
       "t": "2026-12-25T14:05:09+00:00",
       "soc": 99
@@ -417,6 +406,10 @@
     {
       "t": "2027-01-01T14:16:47+00:00",
       "soc": 6
+    },
+    {
+      "t": "2027-01-01T17:34:10+00:00",
+      "soc": 37
     }
   ],
   "booked_power_up": null,
